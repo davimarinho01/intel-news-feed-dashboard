@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-11-21T10:51:14Z",
-  "TotalArticles": 2733,
+  "GeneratedAt": "2026-11-22T10:59:35Z",
+  "TotalArticles": 2742,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1177
+      "Count": 1182
     },
     {
       "Source": "BleepingComputer",
-      "Count": 845
+      "Count": 849
     },
     {
       "Source": "Dark Reading",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 88
+      "Count": 89
     },
     {
       "Severity": "High",
-      "Count": 207
+      "Count": 208
     },
     {
       "Severity": "Medium",
-      "Count": 1229
+      "Count": 1232
     },
     {
       "Severity": "Low",
-      "Count": 1209
+      "Count": 1213
     }
   ],
   "DailyTrend": {
@@ -331,7 +331,7 @@
           12,
           11,
           9,
-          0
+          5
         ]
       },
       {
@@ -478,7 +478,7 @@
           9,
           10,
           9,
-          0
+          4
         ]
       },
       {
@@ -944,6 +944,12 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
       "Cve": "CVE-2026-86950",
       "Count": 5,
       "Severity": "High",
@@ -956,44 +962,38 @@
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-      "Cve": "CVE-2026-82329",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
-    },
-    {
-      "Cve": "CVE-2026-88771",
-      "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
-    },
-    {
-      "Cve": "CVE-2026-73570",
+      "Cve": "CVE-2026-18577",
       "Count": 4,
       "Severity": "High",
-      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
+      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
     },
     {
-      "Cve": "CVE-2026-59310",
+      "Cve": "CVE-2026-104935",
       "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      "Severity": "High",
+      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
+    },
+    {
+      "Cve": "CVE-2026-20079",
+      "Count": 4,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
+    },
+    {
+      "Cve": "CVE-2026-76504",
+      "Count": 4,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 403
+      "Count": 405
     },
     {
       "Keyword": "critical",
-      "Count": 170
+      "Count": 172
     },
     {
       "Keyword": "malware",
@@ -1001,7 +1001,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 121
+      "Count": 122
     },
     {
       "Keyword": "ransomware",
@@ -1029,6 +1029,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-21T11:03:17Z",
+      "Url": "http://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-21T08:49:13Z",
+      "Url": "http://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
+      "Severity": "Critical",
+      "Cvss": 9.8,
+      "Cves": [
+        "CVE-2026-129448"
+      ]
+    },
     {
       "Title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
       "Source": "Dark Reading",
@@ -1225,28 +1247,6 @@
       "Cvss": 9.9,
       "Cves": [
         "CVE-2026-84869"
-      ]
-    },
-    {
-      "Title": "N-able Takes N-central Platform Offline After Discovery of 33 Flaws",
-      "Source": "Dark Reading",
-      "PublishedAt": "2026-11-11T20:05:18Z",
-      "Url": "https://www.darkreading.com/endpoint-security/n-able-n-central-offline-33-flaws",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Critical Zoom Workplace Flaw Could Allow Unauthenticated Remote Privilege Escalation",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-11T16:12:46Z",
-      "Url": "http://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
-      "Severity": "Critical",
-      "Cvss": 9.6,
-      "Cves": [
-        "CVE-2026-108186"
       ]
     }
   ]
