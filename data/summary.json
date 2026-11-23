@@ -1,18 +1,18 @@
 {
-  "GeneratedAt": "2026-11-22T10:59:35Z",
-  "TotalArticles": 2742,
+  "GeneratedAt": "2026-11-23T12:08:21Z",
+  "TotalArticles": 2752,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1182
+      "Count": 1184
     },
     {
       "Source": "BleepingComputer",
-      "Count": 849
+      "Count": 855
     },
     {
       "Source": "Dark Reading",
-      "Count": 408
+      "Count": 410
     },
     {
       "Source": "CISA Advisories",
@@ -30,15 +30,15 @@
     },
     {
       "Severity": "High",
-      "Count": 208
+      "Count": 209
     },
     {
       "Severity": "Medium",
-      "Count": 1232
+      "Count": 1233
     },
     {
       "Severity": "Low",
-      "Count": 1213
+      "Count": 1221
     }
   ],
   "DailyTrend": {
@@ -184,7 +184,9 @@
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
-      "2026-11-21"
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23"
     ],
     "Datasets": [
       {
@@ -331,7 +333,9 @@
           12,
           11,
           9,
-          5
+          5,
+          2,
+          0
         ]
       },
       {
@@ -478,7 +482,9 @@
           9,
           10,
           9,
-          4
+          4,
+          3,
+          3
         ]
       },
       {
@@ -624,7 +630,9 @@
           4,
           5,
           6,
-          3,
+          4,
+          1,
+          0,
           0
         ]
       },
@@ -772,6 +780,8 @@
           1,
           3,
           1,
+          0,
+          0,
           0
         ]
       },
@@ -919,7 +929,9 @@
           1,
           0,
           0,
-          1
+          1,
+          0,
+          0
         ]
       }
     ]
@@ -929,7 +941,7 @@
       "Cve": "CVE-2026-111497",
       "Count": 10,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -989,11 +1001,11 @@
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 405
+      "Count": 407
     },
     {
       "Keyword": "critical",
-      "Count": 172
+      "Count": 173
     },
     {
       "Keyword": "malware",
@@ -1029,6 +1041,17 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-11-23T07:44:19Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
     {
       "Title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
       "Source": "The Hacker News",
@@ -1236,17 +1259,6 @@
       "Cvss": 9.3,
       "Cves": [
         "CVE-2026-120868"
-      ]
-    },
-    {
-      "Title": "SCKit Malware Turns ScreenConnect Support Sessions Into Potential MSP Attack Paths",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-12T13:08:28Z",
-      "Url": "http://thehackernews.com/2026/11/sckit-malware-targets-screenconnect.html",
-      "Severity": "Critical",
-      "Cvss": 9.9,
-      "Cves": [
-        "CVE-2026-84869"
       ]
     }
   ]
