@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-11-23T12:08:21Z",
-  "TotalArticles": 2752,
+  "GeneratedAt": "2026-11-24T13:29:47Z",
+  "TotalArticles": 2774,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1184
+      "Count": 1192
     },
     {
       "Source": "BleepingComputer",
-      "Count": 855
+      "Count": 862
     },
     {
       "Source": "Dark Reading",
-      "Count": 410
+      "Count": 416
     },
     {
       "Source": "CISA Advisories",
-      "Count": 272
+      "Count": 273
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 89
+      "Count": 91
     },
     {
       "Severity": "High",
-      "Count": 209
+      "Count": 212
     },
     {
       "Severity": "Medium",
-      "Count": 1233
+      "Count": 1240
     },
     {
       "Severity": "Low",
-      "Count": 1221
+      "Count": 1231
     }
   ],
   "DailyTrend": {
@@ -335,7 +335,7 @@
           9,
           5,
           2,
-          0
+          8
         ]
       },
       {
@@ -484,7 +484,7 @@
           9,
           4,
           3,
-          3
+          10
         ]
       },
       {
@@ -630,10 +630,10 @@
           4,
           5,
           6,
-          4,
+          5,
           1,
           0,
-          0
+          5
         ]
       },
       {
@@ -782,7 +782,7 @@
           1,
           0,
           0,
-          0
+          1
         ]
       },
       {
@@ -956,6 +956,12 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
+    },
+    {
       "Cve": "CVE-2026-21589",
       "Count": 5,
       "Severity": "Medium",
@@ -968,28 +974,22 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
-    },
-    {
-      "Cve": "CVE-2026-18577",
+      "Cve": "CVE-2026-85706",
       "Count": 4,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
-    },
-    {
-      "Cve": "CVE-2026-104935",
-      "Count": 4,
-      "Severity": "High",
-      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
+      "Severity": "Medium",
+      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
     },
     {
       "Cve": "CVE-2026-20079",
       "Count": 4,
       "Severity": "Critical",
       "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
+    },
+    {
+      "Cve": "CVE-2026-82329",
+      "Count": 4,
+      "Severity": "Medium",
+      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
     },
     {
       "Cve": "CVE-2026-76504",
@@ -1001,15 +1001,15 @@
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 407
+      "Count": 412
     },
     {
       "Keyword": "critical",
-      "Count": 173
+      "Count": 177
     },
     {
       "Keyword": "malware",
-      "Count": 145
+      "Count": 146
     },
     {
       "Keyword": "zero-day",
@@ -1017,11 +1017,11 @@
     },
     {
       "Keyword": "ransomware",
-      "Count": 95
+      "Count": 96
     },
     {
       "Keyword": "vulnerability",
-      "Count": 64
+      "Count": 65
     },
     {
       "Keyword": "phishing",
@@ -1029,7 +1029,7 @@
     },
     {
       "Keyword": "leak",
-      "Count": 38
+      "Count": 39
     },
     {
       "Keyword": "code execution",
@@ -1041,6 +1041,61 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
+      "Source": "Dark Reading",
+      "PublishedAt": "2026-11-23T16:17:21Z",
+      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-23T15:10:48Z",
+      "Url": "http://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-23T13:22:20Z",
+      "Url": "http://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
+      "Severity": "Critical",
+      "Cvss": 9.2,
+      "Cves": [
+        "CVE-2026-134814"
+      ]
+    },
+    {
+      "Title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-23T12:41:04Z",
+      "Url": "http://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
+      "Severity": "Critical",
+      "Cvss": 9.9,
+      "Cves": [
+        "CVE-2026-84869"
+      ]
+    },
+    {
+      "Title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-23T09:11:56Z",
+      "Url": "http://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        "CVE-2026-131914"
+      ]
+    },
     {
       "Title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
       "Source": "BleepingComputer",
@@ -1204,61 +1259,6 @@
       "Cvss": 8.6,
       "Cves": [
         "CVE-2026-114713"
-      ]
-    },
-    {
-      "Title": "Check Point warns of zero-day flaw exploited for root access",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-13T10:44:22Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "New N-able \"4EverAble2Shell\" zero-day exploited hours after PoC released",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-12T19:51:16Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/new-n-able-4everable2shell-zero-day-exploited-hours-after-poc-released/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "New SignDrop Zero-Day Exploit Turns Windows CLFS Security Feature Into SYSTEM Access",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-12T17:50:27Z",
-      "Url": "http://thehackernews.com/2026/11/new-signdrop-zero-day-exploit-turns.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "New Windows SignDrop zero-day gives hackers SYSTEM privileges",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-12T16:04:00Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Citrix Patches 12 NetScaler and Secure Access Client Flaws, Including Authentication Bypass",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-12T15:38:49Z",
-      "Url": "http://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html",
-      "Severity": "Critical",
-      "Cvss": 9.3,
-      "Cves": [
-        "CVE-2026-120868"
       ]
     }
   ]
