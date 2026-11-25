@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-11-24T13:29:47Z",
-  "TotalArticles": 2774,
+  "GeneratedAt": "2026-11-25T12:30:05Z",
+  "TotalArticles": 2806,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1192
+      "Count": 1201
     },
     {
       "Source": "BleepingComputer",
-      "Count": 862
+      "Count": 877
     },
     {
       "Source": "Dark Reading",
-      "Count": 416
+      "Count": 420
     },
     {
       "Source": "CISA Advisories",
-      "Count": 273
+      "Count": 277
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 91
+      "Count": 92
     },
     {
       "Severity": "High",
-      "Count": 212
+      "Count": 214
     },
     {
       "Severity": "Medium",
-      "Count": 1240
+      "Count": 1253
     },
     {
       "Severity": "Low",
-      "Count": 1231
+      "Count": 1247
     }
   ],
   "DailyTrend": {
@@ -186,7 +186,9 @@
       "2026-11-20",
       "2026-11-21",
       "2026-11-22",
-      "2026-11-23"
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25"
     ],
     "Datasets": [
       {
@@ -335,7 +337,9 @@
           9,
           5,
           2,
-          8
+          8,
+          9,
+          0
         ]
       },
       {
@@ -484,7 +488,9 @@
           9,
           4,
           3,
-          10
+          10,
+          11,
+          4
         ]
       },
       {
@@ -633,7 +639,9 @@
           5,
           1,
           0,
-          5
+          5,
+          3,
+          1
         ]
       },
       {
@@ -782,7 +790,9 @@
           1,
           0,
           0,
-          1
+          1,
+          4,
+          0
         ]
       },
       {
@@ -931,6 +941,8 @@
           0,
           1,
           0,
+          0,
+          0,
           0
         ]
       }
@@ -974,22 +986,22 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-85706",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
-    },
-    {
-      "Cve": "CVE-2026-20079",
+      "Cve": "CVE-2026-88771",
       "Count": 4,
       "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
+      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
     },
     {
-      "Cve": "CVE-2026-82329",
+      "Cve": "CVE-2026-59310",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+      "Cve": "CVE-2026-73570",
+      "Count": 4,
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
     },
     {
       "Cve": "CVE-2026-76504",
@@ -1001,11 +1013,11 @@
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 412
+      "Count": 418
     },
     {
       "Keyword": "critical",
-      "Count": 177
+      "Count": 179
     },
     {
       "Keyword": "malware",
@@ -1013,7 +1025,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 122
+      "Count": 124
     },
     {
       "Keyword": "ransomware",
@@ -1021,7 +1033,7 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 65
+      "Count": 66
     },
     {
       "Keyword": "phishing",
@@ -1029,7 +1041,7 @@
     },
     {
       "Keyword": "leak",
-      "Count": 39
+      "Count": 40
     },
     {
       "Keyword": "code execution",
@@ -1041,6 +1053,39 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-11-25T10:10:20Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-24T13:28:26Z",
+      "Url": "http://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        "CVE-2026-123903"
+      ]
+    },
+    {
+      "Title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-24T06:02:45Z",
+      "Url": "http://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
+      "Severity": "Critical",
+      "Cvss": 9.3,
+      "Cves": [
+        "CVE-2026-134624"
+      ]
+    },
     {
       "Title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
       "Source": "Dark Reading",
@@ -1226,39 +1271,6 @@
       "Cvss": 9.4,
       "Cves": [
         "CVE-2026-115731"
-      ]
-    },
-    {
-      "Title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-18T08:24:23Z",
-      "Url": "http://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html",
-      "Severity": "High",
-      "Cvss": 8.1,
-      "Cves": [
-        "CVE-2026-114938"
-      ]
-    },
-    {
-      "Title": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-16T13:27:20Z",
-      "Url": "http://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-14T12:38:35Z",
-      "Url": "http://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-      "Severity": "High",
-      "Cvss": 8.6,
-      "Cves": [
-        "CVE-2026-114713"
       ]
     }
   ]
