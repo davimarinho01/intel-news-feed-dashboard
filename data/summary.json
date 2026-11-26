@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-11-25T12:30:05Z",
-  "TotalArticles": 2806,
+  "GeneratedAt": "2026-11-26T12:10:04Z",
+  "TotalArticles": 2828,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1201
+      "Count": 1210
     },
     {
       "Source": "BleepingComputer",
-      "Count": 877
+      "Count": 884
     },
     {
       "Source": "Dark Reading",
-      "Count": 420
+      "Count": 425
     },
     {
       "Source": "CISA Advisories",
-      "Count": 277
+      "Count": 278
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 92
+      "Count": 93
     },
     {
       "Severity": "High",
-      "Count": 214
+      "Count": 215
     },
     {
       "Severity": "Medium",
-      "Count": 1253
+      "Count": 1263
     },
     {
       "Severity": "Low",
-      "Count": 1247
+      "Count": 1257
     }
   ],
   "DailyTrend": {
@@ -188,7 +188,8 @@
       "2026-11-22",
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-26"
     ],
     "Datasets": [
       {
@@ -338,6 +339,7 @@
           5,
           2,
           8,
+          9,
           9,
           0
         ]
@@ -490,7 +492,8 @@
           3,
           10,
           11,
-          4
+          10,
+          1
         ]
       },
       {
@@ -640,7 +643,8 @@
           1,
           0,
           5,
-          3,
+          4,
+          4,
           1
         ]
       },
@@ -792,6 +796,7 @@
           0,
           1,
           4,
+          1,
           0
         ]
       },
@@ -943,6 +948,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       }
@@ -953,7 +959,7 @@
       "Cve": "CVE-2026-111497",
       "Count": 10,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -968,16 +974,16 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
-    },
-    {
       "Cve": "CVE-2026-21589",
       "Count": 5,
       "Severity": "Medium",
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
       "Cve": "CVE-2026-86950",
@@ -986,10 +992,10 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-88771",
+      "Cve": "CVE-2026-85706",
       "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
+      "Severity": "Medium",
+      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
     },
     {
       "Cve": "CVE-2026-59310",
@@ -998,30 +1004,30 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "Cve": "CVE-2026-73570",
+      "Cve": "CVE-2026-18577",
       "Count": 4,
       "Severity": "High",
-      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
+      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
     },
     {
-      "Cve": "CVE-2026-76504",
+      "Cve": "CVE-2026-88771",
       "Count": 4,
       "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
+      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 418
+      "Count": 424
     },
     {
       "Keyword": "critical",
-      "Count": 179
+      "Count": 181
     },
     {
       "Keyword": "malware",
-      "Count": 146
+      "Count": 147
     },
     {
       "Keyword": "zero-day",
@@ -1049,10 +1055,33 @@
     },
     {
       "Keyword": "cvss",
-      "Count": 26
+      "Count": 27
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-25T12:48:54Z",
+      "Url": "http://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+      "Severity": "High",
+      "Cvss": 8.6,
+      "Cves": [
+        "CVE-2026-120705",
+        "CVE-2026-129243"
+      ]
+    },
+    {
+      "Title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-25T11:23:26Z",
+      "Url": "http://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
+      "Severity": "Critical",
+      "Cvss": 9.8,
+      "Cves": [
+        "CVE-2026-132165"
+      ]
+    },
     {
       "Title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
       "Source": "BleepingComputer",
@@ -1249,28 +1278,6 @@
       "Cvss": null,
       "Cves": [
         null
-      ]
-    },
-    {
-      "Title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-18T17:10:45Z",
-      "Url": "http://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-129448"
-      ]
-    },
-    {
-      "Title": "Hackers Exploiting Critical Puppet RCE Flaw Affecting Enterprise Management Servers",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-18T08:24:31Z",
-      "Url": "http://thehackernews.com/2026/11/hackers-exploiting-critical-puppet-rce.html",
-      "Severity": "Critical",
-      "Cvss": 9.4,
-      "Cves": [
-        "CVE-2026-115731"
       ]
     }
   ]
