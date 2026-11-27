@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-11-26T12:10:04Z",
-  "TotalArticles": 2828,
+  "GeneratedAt": "2026-11-27T11:58:16Z",
+  "TotalArticles": 2844,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1210
+      "Count": 1217
     },
     {
       "Source": "BleepingComputer",
-      "Count": 884
+      "Count": 893
     },
     {
       "Source": "Dark Reading",
@@ -30,15 +30,15 @@
     },
     {
       "Severity": "High",
-      "Count": 215
+      "Count": 217
     },
     {
       "Severity": "Medium",
-      "Count": 1263
+      "Count": 1270
     },
     {
       "Severity": "Low",
-      "Count": 1257
+      "Count": 1264
     }
   ],
   "DailyTrend": {
@@ -189,7 +189,8 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-27"
     ],
     "Datasets": [
       {
@@ -341,6 +342,7 @@
           8,
           9,
           9,
+          7,
           0
         ]
       },
@@ -493,7 +495,8 @@
           10,
           11,
           10,
-          1
+          5,
+          5
         ]
       },
       {
@@ -645,7 +648,8 @@
           5,
           4,
           4,
-          1
+          1,
+          0
         ]
       },
       {
@@ -797,6 +801,7 @@
           1,
           4,
           1,
+          0,
           0
         ]
       },
@@ -949,6 +954,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       }
@@ -974,6 +980,12 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
+      "Cve": "CVE-2026-86950",
+      "Count": 5,
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+    },
+    {
       "Cve": "CVE-2026-21589",
       "Count": 5,
       "Severity": "Medium",
@@ -986,48 +998,42 @@
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-86950",
-      "Count": 5,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
-    },
-    {
-      "Cve": "CVE-2026-85706",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
-    },
-    {
-      "Cve": "CVE-2026-59310",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    },
-    {
-      "Cve": "CVE-2026-18577",
+      "Cve": "CVE-2026-73570",
       "Count": 4,
       "Severity": "High",
-      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
+      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
     },
     {
-      "Cve": "CVE-2026-88771",
+      "Cve": "CVE-2026-5430",
+      "Count": 4,
+      "Severity": "Medium",
+      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
+    },
+    {
+      "Cve": "CVE-2026-114938",
+      "Count": 4,
+      "Severity": "Low",
+      "Url": "http://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
+    },
+    {
+      "Cve": "CVE-2026-76504",
       "Count": 4,
       "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
+      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 424
+      "Count": 427
     },
     {
       "Keyword": "critical",
-      "Count": 181
+      "Count": 182
     },
     {
       "Keyword": "malware",
-      "Count": 147
+      "Count": 150
     },
     {
       "Keyword": "zero-day",
@@ -1039,11 +1045,11 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 66
+      "Count": 67
     },
     {
       "Keyword": "phishing",
-      "Count": 59
+      "Count": 60
     },
     {
       "Keyword": "leak",
@@ -1059,6 +1065,29 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Remus malware steals Gmail messages via fake Google Sheets extension",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-11-26T15:23:28Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-26T07:02:34Z",
+      "Url": "http://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        "CVE-2026-136716",
+        "CVE-2026-132165"
+      ]
+    },
     {
       "Title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
       "Source": "The Hacker News",
@@ -1252,28 +1281,6 @@
       "Source": "The Hacker News",
       "PublishedAt": "2026-11-20T05:30:01Z",
       "Url": "http://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "VMware patches vCenter zero-day exploited in attacks since September",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-20T00:26:25Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-19T15:11:06Z",
-      "Url": "http://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
       "Severity": "High",
       "Cvss": null,
       "Cves": [
