@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-11-27T11:58:16Z",
-  "TotalArticles": 2844,
+  "GeneratedAt": "2026-11-28T11:34:27Z",
+  "TotalArticles": 2858,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1217
+      "Count": 1223
     },
     {
       "Source": "BleepingComputer",
-      "Count": 893
+      "Count": 899
     },
     {
       "Source": "Dark Reading",
-      "Count": 425
+      "Count": 426
     },
     {
       "Source": "CISA Advisories",
-      "Count": 278
+      "Count": 279
     },
     {
       "Source": "Krebs on Security",
@@ -30,15 +30,15 @@
     },
     {
       "Severity": "High",
-      "Count": 217
+      "Count": 219
     },
     {
       "Severity": "Medium",
-      "Count": 1270
+      "Count": 1274
     },
     {
       "Severity": "Low",
-      "Count": 1264
+      "Count": 1272
     }
   ],
   "DailyTrend": {
@@ -343,7 +343,7 @@
           9,
           9,
           7,
-          0
+          6
         ]
       },
       {
@@ -496,7 +496,7 @@
           11,
           10,
           5,
-          5
+          11
         ]
       },
       {
@@ -649,7 +649,7 @@
           4,
           4,
           1,
-          0
+          1
         ]
       },
       {
@@ -802,7 +802,7 @@
           4,
           1,
           0,
-          0
+          1
         ]
       },
       {
@@ -980,12 +980,6 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-86950",
-      "Count": 5,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
-    },
-    {
       "Cve": "CVE-2026-21589",
       "Count": 5,
       "Severity": "Medium",
@@ -998,46 +992,52 @@
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-73570",
+      "Cve": "CVE-2026-86950",
+      "Count": 5,
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+    },
+    {
+      "Cve": "CVE-2026-18577",
       "Count": 4,
       "Severity": "High",
-      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
+      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
     },
     {
-      "Cve": "CVE-2026-5430",
+      "Cve": "CVE-2026-82329",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
+      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
     },
     {
-      "Cve": "CVE-2026-114938",
+      "Cve": "CVE-2026-59310",
       "Count": 4,
-      "Severity": "Low",
-      "Url": "http://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "Cve": "CVE-2026-76504",
+      "Cve": "CVE-2026-85706",
       "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
+      "Severity": "Medium",
+      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 427
+      "Count": 428
     },
     {
       "Keyword": "critical",
-      "Count": 182
+      "Count": 183
     },
     {
       "Keyword": "malware",
-      "Count": 150
+      "Count": 152
     },
     {
       "Keyword": "zero-day",
-      "Count": 124
+      "Count": 126
     },
     {
       "Keyword": "ransomware",
@@ -1057,7 +1057,7 @@
     },
     {
       "Keyword": "code execution",
-      "Count": 36
+      "Count": 37
     },
     {
       "Keyword": "cvss",
@@ -1065,6 +1065,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-11-27T17:06:13Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-11-27T05:48:20Z",
+      "Url": "http://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
     {
       "Title": "Remus malware steals Gmail messages via fake Google Sheets extension",
       "Source": "BleepingComputer",
@@ -1263,28 +1285,6 @@
       "Cvss": 9.8,
       "Cves": [
         "CVE-2026-76466"
-      ]
-    },
-    {
-      "Title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-20T09:38:15Z",
-      "Url": "http://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-123890"
-      ]
-    },
-    {
-      "Title": "New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-20T05:30:01Z",
-      "Url": "http://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
       ]
     }
   ]
