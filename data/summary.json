@@ -1,18 +1,18 @@
 {
-  "GeneratedAt": "2026-11-28T11:34:27Z",
-  "TotalArticles": 2858,
+  "GeneratedAt": "2026-11-29T11:45:00Z",
+  "TotalArticles": 2863,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1223
+      "Count": 1224
     },
     {
       "Source": "BleepingComputer",
-      "Count": 899
+      "Count": 901
     },
     {
       "Source": "Dark Reading",
-      "Count": 426
+      "Count": 428
     },
     {
       "Source": "CISA Advisories",
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1274
+      "Count": 1276
     },
     {
       "Severity": "Low",
-      "Count": 1272
+      "Count": 1275
     }
   ],
   "DailyTrend": {
@@ -190,7 +190,8 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-28"
     ],
     "Datasets": [
       {
@@ -343,7 +344,8 @@
           9,
           9,
           7,
-          6
+          6,
+          1
         ]
       },
       {
@@ -496,7 +498,8 @@
           11,
           10,
           5,
-          11
+          11,
+          2
         ]
       },
       {
@@ -646,10 +649,11 @@
           1,
           0,
           5,
-          4,
-          4,
+          5,
+          5,
           1,
-          1
+          1,
+          0
         ]
       },
       {
@@ -802,7 +806,8 @@
           4,
           1,
           0,
-          1
+          1,
+          0
         ]
       },
       {
@@ -955,6 +960,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       }
@@ -965,7 +971,7 @@
       "Cve": "CVE-2026-111497",
       "Count": 10,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
     },
     {
       "Cve": "CVE-2026-109618",
