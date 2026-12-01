@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-11-30T13:18:19Z",
-  "TotalArticles": 2870,
+  "GeneratedAt": "2026-12-01T20:46:16Z",
+  "TotalArticles": 2906,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1224
+      "Count": 1233
     },
     {
       "Source": "BleepingComputer",
-      "Count": 908
+      "Count": 923
     },
     {
       "Source": "Dark Reading",
-      "Count": 428
+      "Count": 435
     },
     {
       "Source": "CISA Advisories",
-      "Count": 279
+      "Count": 284
     },
     {
       "Source": "Krebs on Security",
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1276
+      "Count": 1291
     },
     {
       "Severity": "Low",
-      "Count": 1282
+      "Count": 1303
     }
   ],
   "DailyTrend": {
@@ -193,7 +193,8 @@
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01"
     ],
     "Datasets": [
       {
@@ -349,6 +350,7 @@
           6,
           1,
           0,
+          9,
           0
         ]
       },
@@ -505,7 +507,8 @@
           11,
           2,
           2,
-          5
+          9,
+          11
         ]
       },
       {
@@ -661,7 +664,8 @@
           1,
           0,
           0,
-          0
+          6,
+          1
         ]
       },
       {
@@ -817,7 +821,8 @@
           1,
           0,
           0,
-          0
+          2,
+          3
         ]
       },
       {
@@ -973,6 +978,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       }
@@ -983,7 +989,7 @@
       "Cve": "CVE-2026-111497",
       "Count": 10,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -998,10 +1004,10 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-21589",
+      "Cve": "CVE-2026-86950",
       "Count": 5,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
       "Cve": "CVE-2026-88772",
@@ -1010,22 +1016,10 @@
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-86950",
+      "Cve": "CVE-2026-21589",
       "Count": 5,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
-    },
-    {
-      "Cve": "CVE-2026-18577",
-      "Count": 4,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
-    },
-    {
-      "Cve": "CVE-2026-82329",
-      "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
       "Cve": "CVE-2026-59310",
@@ -1034,24 +1028,36 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     },
     {
-      "Cve": "CVE-2026-85706",
+      "Cve": "CVE-2026-76504",
+      "Count": 4,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
+    },
+    {
+      "Cve": "CVE-2026-105133",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
+      "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
+    },
+    {
+      "Cve": "CVE-2026-104935",
+      "Count": 4,
+      "Severity": "High",
+      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 428
+      "Count": 431
     },
     {
       "Keyword": "critical",
-      "Count": 183
+      "Count": 187
     },
     {
       "Keyword": "malware",
-      "Count": 152
+      "Count": 154
     },
     {
       "Keyword": "zero-day",
