@@ -1,32 +1,32 @@
 {
-  "GeneratedAt": "2026-12-01T20:46:16Z",
-  "TotalArticles": 2906,
+  "GeneratedAt": "2026-12-03T01:56:38Z",
+  "TotalArticles": 2932,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1233
+      "Count": 1239
     },
     {
       "Source": "BleepingComputer",
-      "Count": 923
+      "Count": 935
     },
     {
       "Source": "Dark Reading",
-      "Count": 435
+      "Count": 441
     },
     {
       "Source": "CISA Advisories",
-      "Count": 284
+      "Count": 285
     },
     {
       "Source": "Krebs on Security",
-      "Count": 31
+      "Count": 32
     }
   ],
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 93
+      "Count": 95
     },
     {
       "Severity": "High",
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1291
+      "Count": 1299
     },
     {
       "Severity": "Low",
-      "Count": 1303
+      "Count": 1319
     }
   ],
   "DailyTrend": {
@@ -194,7 +194,8 @@
       "2026-11-28",
       "2026-11-29",
       "2026-11-30",
-      "2026-12-01"
+      "2026-12-01",
+      "2026-12-02"
     ],
     "Datasets": [
       {
@@ -351,7 +352,8 @@
           1,
           0,
           9,
-          0
+          0,
+          6
         ]
       },
       {
@@ -508,6 +510,7 @@
           2,
           2,
           9,
+          12,
           11
         ]
       },
@@ -665,7 +668,8 @@
           0,
           0,
           6,
-          1
+          3,
+          4
         ]
       },
       {
@@ -822,7 +826,8 @@
           0,
           0,
           2,
-          3
+          3,
+          1
         ]
       },
       {
@@ -979,7 +984,8 @@
           0,
           0,
           0,
-          0
+          0,
+          1
         ]
       }
     ]
@@ -989,7 +995,7 @@
       "Cve": "CVE-2026-111497",
       "Count": 10,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -1022,10 +1028,10 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-59310",
+      "Cve": "CVE-2026-18577",
       "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
     },
     {
       "Cve": "CVE-2026-76504",
@@ -1053,11 +1059,11 @@
     },
     {
       "Keyword": "critical",
-      "Count": 187
+      "Count": 188
     },
     {
       "Keyword": "malware",
-      "Count": 154
+      "Count": 156
     },
     {
       "Keyword": "zero-day",
@@ -1069,7 +1075,7 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 67
+      "Count": 68
     },
     {
       "Keyword": "phishing",
@@ -1077,7 +1083,7 @@
     },
     {
       "Keyword": "leak",
-      "Count": 40
+      "Count": 41
     },
     {
       "Keyword": "code execution",
@@ -1089,6 +1095,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-02T14:57:04Z",
+      "Url": "http://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "Severity": "Critical",
+      "Cvss": 10.0,
+      "Cves": [
+        "CVE-2026-137285"
+      ]
+    },
+    {
+      "Title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-02T13:30:23Z",
+      "Url": "http://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "Severity": "Critical",
+      "Cvss": 9.0,
+      "Cves": [
+        "CVE-2026-124827"
+      ]
+    },
     {
       "Title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
       "Source": "BleepingComputer",
@@ -1287,28 +1315,6 @@
       "Cvss": null,
       "Cves": [
         null
-      ]
-    },
-    {
-      "Title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-20T17:30:00Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-20T10:32:50Z",
-      "Url": "http://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-76466"
       ]
     }
   ]
