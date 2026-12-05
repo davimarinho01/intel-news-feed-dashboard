@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-12-04T04:04:53Z",
-  "TotalArticles": 2963,
+  "GeneratedAt": "2026-12-05T11:42:56Z",
+  "TotalArticles": 2986,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1252
+      "Count": 1259
     },
     {
       "Source": "BleepingComputer",
-      "Count": 947
+      "Count": 957
     },
     {
       "Source": "Dark Reading",
-      "Count": 446
+      "Count": 451
     },
     {
       "Source": "CISA Advisories",
-      "Count": 286
+      "Count": 287
     },
     {
       "Source": "Krebs on Security",
@@ -30,15 +30,15 @@
     },
     {
       "Severity": "High",
-      "Count": 219
+      "Count": 222
     },
     {
       "Severity": "Medium",
-      "Count": 1316
+      "Count": 1323
     },
     {
       "Severity": "Low",
-      "Count": 1333
+      "Count": 1346
     }
   ],
   "DailyTrend": {
@@ -357,7 +357,7 @@
           0,
           6,
           13,
-          0
+          7
         ]
       },
       {
@@ -517,7 +517,7 @@
           12,
           11,
           11,
-          1
+          11
         ]
       },
       {
@@ -676,8 +676,8 @@
           6,
           3,
           4,
-          5,
-          0
+          6,
+          4
         ]
       },
       {
@@ -837,7 +837,7 @@
           3,
           1,
           1,
-          0
+          1
         ]
       },
       {
@@ -1022,16 +1022,16 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
-    },
-    {
       "Cve": "CVE-2026-86950",
       "Count": 5,
       "Severity": "High",
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+    },
+    {
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
       "Cve": "CVE-2026-21589",
@@ -1040,42 +1040,42 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-76504",
-      "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
-    },
-    {
-      "Cve": "CVE-2026-105133",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
-    },
-    {
-      "Cve": "CVE-2026-104935",
+      "Cve": "CVE-2026-18577",
       "Count": 4,
       "Severity": "High",
-      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
+      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
+    },
+    {
+      "Cve": "CVE-2026-114938",
+      "Count": 4,
+      "Severity": "Low",
+      "Url": "http://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
     },
     {
       "Cve": "CVE-2026-73570",
       "Count": 4,
       "Severity": "High",
       "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
+    },
+    {
+      "Cve": "CVE-2026-76504",
+      "Count": 4,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 435
+      "Count": 441
     },
     {
       "Keyword": "critical",
-      "Count": 195
+      "Count": 198
     },
     {
       "Keyword": "malware",
-      "Count": 158
+      "Count": 160
     },
     {
       "Keyword": "zero-day",
@@ -1083,11 +1083,11 @@
     },
     {
       "Keyword": "ransomware",
-      "Count": 97
+      "Count": 98
     },
     {
       "Keyword": "vulnerability",
-      "Count": 69
+      "Count": 70
     },
     {
       "Keyword": "phishing",
@@ -1107,6 +1107,39 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-04T10:50:25Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-04T07:37:14Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-04T04:19:14Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "Severity": "High",
+      "Cvss": 7.5,
+      "Cves": [
+        "CVE-2026-87887"
+      ]
+    },
     {
       "Title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
       "Source": "The Hacker News",
@@ -1290,39 +1323,6 @@
       "Source": "BleepingComputer",
       "PublishedAt": "2026-11-23T07:44:19Z",
       "Url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-21T11:03:17Z",
-      "Url": "http://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-21T08:49:13Z",
-      "Url": "http://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-129448"
-      ]
-    },
-    {
-      "Title": "China's 'Armory Castle' Lays Siege to VMware vCenter Zero-Day",
-      "Source": "Dark Reading",
-      "PublishedAt": "2026-11-20T21:03:27Z",
-      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day",
       "Severity": "High",
       "Cvss": null,
       "Cves": [
