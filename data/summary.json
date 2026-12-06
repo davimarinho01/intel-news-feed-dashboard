@@ -1,18 +1,18 @@
 {
-  "GeneratedAt": "2026-12-05T11:42:56Z",
-  "TotalArticles": 2986,
+  "GeneratedAt": "2026-12-06T11:40:07Z",
+  "TotalArticles": 2999,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1259
+      "Count": 1266
     },
     {
       "Source": "BleepingComputer",
-      "Count": 957
+      "Count": 961
     },
     {
       "Source": "Dark Reading",
-      "Count": 451
+      "Count": 453
     },
     {
       "Source": "CISA Advisories",
@@ -26,7 +26,7 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 95
+      "Count": 97
     },
     {
       "Severity": "High",
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1323
+      "Count": 1326
     },
     {
       "Severity": "Low",
-      "Count": 1346
+      "Count": 1354
     }
   ],
   "DailyTrend": {
@@ -197,7 +197,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-05"
     ],
     "Datasets": [
       {
@@ -357,6 +358,7 @@
           0,
           6,
           13,
+          7,
           7
         ]
       },
@@ -517,7 +519,8 @@
           12,
           11,
           11,
-          11
+          11,
+          4
         ]
       },
       {
@@ -677,7 +680,8 @@
           3,
           4,
           6,
-          4
+          6,
+          0
         ]
       },
       {
@@ -837,7 +841,8 @@
           3,
           1,
           1,
-          1
+          1,
+          0
         ]
       },
       {
@@ -997,6 +1002,7 @@
           0,
           1,
           0,
+          0,
           0
         ]
       }
@@ -1067,11 +1073,11 @@
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 441
+      "Count": 443
     },
     {
       "Keyword": "critical",
-      "Count": 198
+      "Count": 200
     },
     {
       "Keyword": "malware",
@@ -1107,6 +1113,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-05T11:04:59Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "Severity": "Critical",
+      "Cvss": 9.0,
+      "Cves": [
+        "CVE-2026-58072"
+      ]
+    },
+    {
+      "Title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-05T05:51:09Z",
+      "Url": "http://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "Severity": "Critical",
+      "Cvss": 9.3,
+      "Cves": [
+        "CVE-2026-80325"
+      ]
+    },
     {
       "Title": "Hackers now exploiting critical Veeam flaws patched in August",
       "Source": "BleepingComputer",
@@ -1305,28 +1333,6 @@
       "Cvss": 9.9,
       "Cves": [
         "CVE-2026-84869"
-      ]
-    },
-    {
-      "Title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-23T09:11:56Z",
-      "Url": "http://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        "CVE-2026-131914"
-      ]
-    },
-    {
-      "Title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-23T07:44:19Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
       ]
     }
   ]
