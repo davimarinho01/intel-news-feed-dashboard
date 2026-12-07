@@ -1,6 +1,6 @@
 {
-  "GeneratedAt": "2026-12-06T11:40:07Z",
-  "TotalArticles": 2999,
+  "GeneratedAt": "2026-12-07T13:00:35Z",
+  "TotalArticles": 3008,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
@@ -8,7 +8,7 @@
     },
     {
       "Source": "BleepingComputer",
-      "Count": 961
+      "Count": 970
     },
     {
       "Source": "Dark Reading",
@@ -30,15 +30,15 @@
     },
     {
       "Severity": "High",
-      "Count": 222
+      "Count": 224
     },
     {
       "Severity": "Medium",
-      "Count": 1326
+      "Count": 1328
     },
     {
       "Severity": "Low",
-      "Count": 1354
+      "Count": 1359
     }
   ],
   "DailyTrend": {
@@ -198,7 +198,9 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
     ],
     "Datasets": [
       {
@@ -359,7 +361,9 @@
           6,
           13,
           7,
-          7
+          7,
+          0,
+          0
         ]
       },
       {
@@ -520,6 +524,8 @@
           11,
           11,
           11,
+          4,
+          5,
           4
         ]
       },
@@ -681,6 +687,8 @@
           4,
           6,
           6,
+          0,
+          0,
           0
         ]
       },
@@ -842,6 +850,8 @@
           1,
           1,
           1,
+          0,
+          0,
           0
         ]
       },
@@ -1003,6 +1013,8 @@
           1,
           0,
           0,
+          0,
+          0,
           0
         ]
       }
@@ -1028,16 +1040,16 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-86950",
-      "Count": 5,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
-    },
-    {
       "Cve": "CVE-2026-88772",
       "Count": 5,
       "Severity": "Critical",
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
+    },
+    {
+      "Cve": "CVE-2026-86950",
+      "Count": 5,
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
       "Cve": "CVE-2026-21589",
@@ -1046,34 +1058,34 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-18577",
+      "Cve": "CVE-2026-88771",
       "Count": 4,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
-    },
-    {
-      "Cve": "CVE-2026-114938",
-      "Count": 4,
-      "Severity": "Low",
-      "Url": "http://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
-    },
-    {
-      "Cve": "CVE-2026-73570",
-      "Count": 4,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
     },
     {
       "Cve": "CVE-2026-76504",
       "Count": 4,
       "Severity": "Critical",
       "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
+    },
+    {
+      "Cve": "CVE-2026-105133",
+      "Count": 4,
+      "Severity": "Medium",
+      "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
+    },
+    {
+      "Cve": "CVE-2026-104935",
+      "Count": 4,
+      "Severity": "High",
+      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 443
+      "Count": 446
     },
     {
       "Keyword": "critical",
@@ -1085,7 +1097,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 126
+      "Count": 127
     },
     {
       "Keyword": "ransomware",
@@ -1093,7 +1105,7 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 70
+      "Count": 71
     },
     {
       "Keyword": "phishing",
@@ -1113,6 +1125,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-07T09:34:17Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        "CVE-2026-139934"
+      ]
+    },
+    {
+      "Title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-07T08:30:41Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
     {
       "Title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
       "Source": "The Hacker News",
@@ -1311,28 +1345,6 @@
       "Cvss": null,
       "Cves": [
         null
-      ]
-    },
-    {
-      "Title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-23T13:22:20Z",
-      "Url": "http://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-      "Severity": "Critical",
-      "Cvss": 9.2,
-      "Cves": [
-        "CVE-2026-134814"
-      ]
-    },
-    {
-      "Title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-23T12:41:04Z",
-      "Url": "http://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-      "Severity": "Critical",
-      "Cvss": 9.9,
-      "Cves": [
-        "CVE-2026-84869"
       ]
     }
   ]
