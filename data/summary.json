@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-12-07T13:00:35Z",
-  "TotalArticles": 3008,
+  "GeneratedAt": "2026-12-08T14:09:58Z",
+  "TotalArticles": 3033,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1266
+      "Count": 1274
     },
     {
       "Source": "BleepingComputer",
-      "Count": 970
+      "Count": 982
     },
     {
       "Source": "Dark Reading",
-      "Count": 453
+      "Count": 457
     },
     {
       "Source": "CISA Advisories",
-      "Count": 287
+      "Count": 288
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 97
+      "Count": 98
     },
     {
       "Severity": "High",
-      "Count": 224
+      "Count": 227
     },
     {
       "Severity": "Medium",
-      "Count": 1328
+      "Count": 1338
     },
     {
       "Severity": "Low",
-      "Count": 1359
+      "Count": 1370
     }
   ],
   "DailyTrend": {
@@ -200,7 +200,8 @@
       "2026-12-04",
       "2026-12-05",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "Datasets": [
       {
@@ -363,6 +364,7 @@
           7,
           7,
           0,
+          8,
           0
         ]
       },
@@ -526,7 +528,8 @@
           11,
           4,
           5,
-          4
+          11,
+          5
         ]
       },
       {
@@ -689,6 +692,7 @@
           6,
           0,
           0,
+          4,
           0
         ]
       },
@@ -852,6 +856,7 @@
           1,
           0,
           0,
+          1,
           0
         ]
       },
@@ -1015,6 +1020,7 @@
           0,
           0,
           0,
+          0,
           0
         ]
       }
@@ -1025,7 +1031,7 @@
       "Cve": "CVE-2026-111497",
       "Count": 10,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -1040,12 +1046,6 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
-    },
-    {
       "Cve": "CVE-2026-86950",
       "Count": 5,
       "Severity": "High",
@@ -1058,16 +1058,16 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-88771",
-      "Count": 4,
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
       "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-76504",
+      "Cve": "CVE-2026-114938",
       "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
+      "Severity": "Low",
+      "Url": "http://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
     },
     {
       "Cve": "CVE-2026-105133",
@@ -1076,20 +1076,26 @@
       "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
     },
     {
-      "Cve": "CVE-2026-104935",
+      "Cve": "CVE-2026-76504",
       "Count": 4,
-      "Severity": "High",
-      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
+    },
+    {
+      "Cve": "CVE-2026-5430",
+      "Count": 4,
+      "Severity": "Medium",
+      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 446
+      "Count": 453
     },
     {
       "Keyword": "critical",
-      "Count": 200
+      "Count": 204
     },
     {
       "Keyword": "malware",
@@ -1097,7 +1103,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 127
+      "Count": 129
     },
     {
       "Keyword": "ransomware",
@@ -1105,7 +1111,7 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 71
+      "Count": 74
     },
     {
       "Keyword": "phishing",
@@ -1117,14 +1123,47 @@
     },
     {
       "Keyword": "code execution",
-      "Count": 38
+      "Count": 39
     },
     {
       "Keyword": "cvss",
-      "Count": 27
+      "Count": 28
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-08T11:35:20Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-07T16:12:42Z",
+      "Url": "http://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "Source": "Dark Reading",
+      "PublishedAt": "2026-12-07T15:55:18Z",
+      "Url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
     {
       "Title": "CISA warns of actively exploited Microsoft Azure vulnerability",
       "Source": "BleepingComputer",
@@ -1145,6 +1184,17 @@
       "Cvss": null,
       "Cves": [
         null
+      ]
+    },
+    {
+      "Title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-07T06:16:21Z",
+      "Url": "http://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "Severity": "Critical",
+      "Cvss": 9.3,
+      "Cves": [
+        "CVE-2026-145693"
       ]
     },
     {
@@ -1297,50 +1347,6 @@
       "Source": "BleepingComputer",
       "PublishedAt": "2026-11-25T10:10:20Z",
       "Url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-24T13:28:26Z",
-      "Url": "http://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        "CVE-2026-123903"
-      ]
-    },
-    {
-      "Title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-24T06:02:45Z",
-      "Url": "http://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-      "Severity": "Critical",
-      "Cvss": 9.3,
-      "Cves": [
-        "CVE-2026-134624"
-      ]
-    },
-    {
-      "Title": "AI Agents Zip From Flaw Discovery to Root Access in 11 Minutes",
-      "Source": "Dark Reading",
-      "PublishedAt": "2026-11-23T16:17:21Z",
-      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "⚡ Weekly Recap: VMware 0-Day, Java4Shell, NGINX2Root, Ruby2Shell, and a Whole Lot of Shell Trouble",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-23T15:10:48Z",
-      "Url": "http://thehackernews.com/2026/11/weekly-recap-vmware-0-day-java4shell.html",
       "Severity": "High",
       "Cvss": null,
       "Cves": [
