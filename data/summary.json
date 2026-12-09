@@ -1,44 +1,44 @@
 {
-  "GeneratedAt": "2026-12-08T14:09:58Z",
-  "TotalArticles": 3033,
+  "GeneratedAt": "2026-12-09T16:18:12Z",
+  "TotalArticles": 3074,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1274
+      "Count": 1283
     },
     {
       "Source": "BleepingComputer",
-      "Count": 982
+      "Count": 997
     },
     {
       "Source": "Dark Reading",
-      "Count": 457
+      "Count": 464
     },
     {
       "Source": "CISA Advisories",
-      "Count": 288
+      "Count": 297
     },
     {
       "Source": "Krebs on Security",
-      "Count": 32
+      "Count": 33
     }
   ],
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 98
+      "Count": 99
     },
     {
       "Severity": "High",
-      "Count": 227
+      "Count": 233
     },
     {
       "Severity": "Medium",
-      "Count": 1338
+      "Count": 1349
     },
     {
       "Severity": "Low",
-      "Count": 1370
+      "Count": 1393
     }
   ],
   "DailyTrend": {
@@ -201,7 +201,8 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
     ],
     "Datasets": [
       {
@@ -365,6 +366,7 @@
           7,
           0,
           8,
+          9,
           0
         ]
       },
@@ -529,7 +531,8 @@
           4,
           5,
           11,
-          5
+          12,
+          8
         ]
       },
       {
@@ -693,7 +696,8 @@
           0,
           0,
           4,
-          0
+          5,
+          2
         ]
       },
       {
@@ -857,6 +861,7 @@
           0,
           0,
           1,
+          9,
           0
         ]
       },
@@ -1021,7 +1026,8 @@
           0,
           0,
           0,
-          0
+          0,
+          1
         ]
       }
     ]
@@ -1046,6 +1052,18 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
+      "Cve": "CVE-2026-114938",
+      "Count": 7,
+      "Severity": "High",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
+    },
+    {
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
+    },
+    {
       "Cve": "CVE-2026-86950",
       "Count": 5,
       "Severity": "High",
@@ -1058,44 +1076,32 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
-    },
-    {
-      "Cve": "CVE-2026-114938",
+      "Cve": "CVE-2026-73570",
       "Count": 4,
-      "Severity": "Low",
-      "Url": "http://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html"
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
     },
     {
-      "Cve": "CVE-2026-105133",
+      "Cve": "CVE-2026-85706",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
+      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
     },
     {
       "Cve": "CVE-2026-76504",
       "Count": 4,
       "Severity": "Critical",
       "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
-    },
-    {
-      "Cve": "CVE-2026-5430",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 453
+      "Count": 454
     },
     {
       "Keyword": "critical",
-      "Count": 204
+      "Count": 205
     },
     {
       "Keyword": "malware",
@@ -1103,11 +1109,11 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 129
+      "Count": 130
     },
     {
       "Keyword": "ransomware",
-      "Count": 98
+      "Count": 99
     },
     {
       "Keyword": "vulnerability",
@@ -1123,7 +1129,7 @@
     },
     {
       "Keyword": "code execution",
-      "Count": 39
+      "Count": 40
     },
     {
       "Keyword": "cvss",
@@ -1131,6 +1137,72 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "Source": "Krebs on Security",
+      "PublishedAt": "2026-12-09T00:42:14Z",
+      "Url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+      "Source": "Dark Reading",
+      "PublishedAt": "2026-12-08T22:35:06Z",
+      "Url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days ",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-08T19:03:53Z",
+      "Url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Siemens Desigo CC, Siveillance Control",
+      "Source": "CISA Advisories",
+      "PublishedAt": "2026-12-08T12:00:00Z",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "Severity": "High",
+      "Cvss": 8.1,
+      "Cves": [
+        "CVE-2026-114938"
+      ]
+    },
+    {
+      "Title": "Siemens Industrial Edge Management Pro/Virtual",
+      "Source": "CISA Advisories",
+      "PublishedAt": "2026-12-08T12:00:00Z",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "Severity": "High",
+      "Cvss": 8.1,
+      "Cves": [
+        "CVE-2026-114938"
+      ]
+    },
+    {
+      "Title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-08T11:39:46Z",
+      "Url": "http://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
     {
       "Title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
       "Source": "BleepingComputer",
@@ -1140,6 +1212,17 @@
       "Cvss": null,
       "Cves": [
         null
+      ]
+    },
+    {
+      "Title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-08T06:10:57Z",
+      "Url": "http://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "Severity": "Critical",
+      "Cvss": 9.3,
+      "Cves": [
+        "CVE-2026-145693"
       ]
     },
     {
@@ -1272,85 +1355,6 @@
       "Cvss": 9.0,
       "Cves": [
         "CVE-2026-124827"
-      ]
-    },
-    {
-      "Title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-27T17:06:13Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-27T05:48:20Z",
-      "Url": "http://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-26T15:23:28Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-26T07:02:34Z",
-      "Url": "http://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        "CVE-2026-136716",
-        "CVE-2026-132165"
-      ]
-    },
-    {
-      "Title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-25T12:48:54Z",
-      "Url": "http://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
-      "Severity": "High",
-      "Cvss": 8.6,
-      "Cves": [
-        "CVE-2026-120705",
-        "CVE-2026-129243"
-      ]
-    },
-    {
-      "Title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-11-25T11:23:26Z",
-      "Url": "http://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-132165"
-      ]
-    },
-    {
-      "Title": "Hackers now exploit critical Drupal RCE flaw to hijack sites",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-11-25T10:10:20Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
       ]
     }
   ]
