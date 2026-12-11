@@ -1,44 +1,44 @@
 {
-  "GeneratedAt": "2026-12-10T17:56:16Z",
-  "TotalArticles": 3112,
+  "GeneratedAt": "2026-12-11T19:16:16Z",
+  "TotalArticles": 3145,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1295
+      "Count": 1307
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1009
+      "Count": 1023
     },
     {
       "Source": "Dark Reading",
-      "Count": 469
+      "Count": 473
     },
     {
       "Source": "CISA Advisories",
-      "Count": 306
+      "Count": 308
     },
     {
       "Source": "Krebs on Security",
-      "Count": 33
+      "Count": 34
     }
   ],
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 100
+      "Count": 102
     },
     {
       "Severity": "High",
-      "Count": 235
+      "Count": 238
     },
     {
       "Severity": "Medium",
-      "Count": 1369
+      "Count": 1387
     },
     {
       "Severity": "Low",
-      "Count": 1408
+      "Count": 1418
     }
   ],
   "DailyTrend": {
@@ -203,7 +203,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "Datasets": [
       {
@@ -368,6 +369,7 @@
           0,
           8,
           9,
+          12,
           12,
           0
         ]
@@ -535,6 +537,7 @@
           11,
           12,
           11,
+          14,
           9
         ]
       },
@@ -701,7 +704,8 @@
           4,
           5,
           5,
-          2
+          5,
+          1
         ]
       },
       {
@@ -867,7 +871,8 @@
           1,
           9,
           1,
-          8
+          10,
+          0
         ]
       },
       {
@@ -1033,7 +1038,8 @@
           0,
           0,
           1,
-          0
+          0,
+          1
         ]
       }
     ]
@@ -1052,6 +1058,12 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
+      "Cve": "CVE-2026-142748",
+      "Count": 8,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+    },
+    {
       "Cve": "CVE-2026-109619",
       "Count": 8,
       "Severity": "Medium",
@@ -1064,10 +1076,10 @@
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
     },
     {
-      "Cve": "CVE-2026-142748",
-      "Count": 6,
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
       "Cve": "CVE-2026-88772",
@@ -1082,67 +1094,116 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+      "Cve": "CVE-2026-18577",
+      "Count": 4,
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
     },
     {
-      "Cve": "CVE-2026-88771",
+      "Cve": "CVE-2026-20079",
       "Count": 4,
       "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
-    },
-    {
-      "Cve": "CVE-2026-76504",
-      "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
+      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 461
+      "Count": 470
     },
     {
       "Keyword": "critical",
-      "Count": 212
+      "Count": 218
     },
     {
       "Keyword": "malware",
-      "Count": 161
+      "Count": 162
     },
     {
       "Keyword": "zero-day",
-      "Count": 131
+      "Count": 133
     },
     {
       "Keyword": "ransomware",
-      "Count": 100
+      "Count": 102
     },
     {
       "Keyword": "vulnerability",
-      "Count": 75
+      "Count": 76
     },
     {
       "Keyword": "phishing",
       "Count": 61
     },
     {
+      "Keyword": "code execution",
+      "Count": 44
+    },
+    {
       "Keyword": "leak",
       "Count": 41
     },
     {
-      "Keyword": "code execution",
-      "Count": 40
-    },
-    {
       "Keyword": "cvss",
-      "Count": 29
+      "Count": 30
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-11T09:34:17Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-10T20:18:19Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-10T18:44:25Z",
+      "Url": "http://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "Severity": "Critical",
+      "Cvss": 9.6,
+      "Cves": [
+        "CVE-2026-147577"
+      ]
+    },
+    {
+      "Title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-10T18:18:28Z",
+      "Url": "http://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "Severity": "High",
+      "Cvss": 8.3,
+      "Cves": [
+        "CVE-2026-0342"
+      ]
+    },
+    {
+      "Title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-10T14:00:57Z",
+      "Url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "Severity": "Critical",
+      "Cvss": 9.8,
+      "Cves": [
+        "CVE-2026-142748"
+      ]
+    },
     {
       "Title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
       "Source": "BleepingComputer",
@@ -1302,61 +1363,6 @@
       "Source": "BleepingComputer",
       "PublishedAt": "2026-12-07T08:30:41Z",
       "Url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-07T06:16:21Z",
-      "Url": "http://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "Severity": "Critical",
-      "Cvss": 9.3,
-      "Cves": [
-        "CVE-2026-145693"
-      ]
-    },
-    {
-      "Title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-05T11:04:59Z",
-      "Url": "http://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "Severity": "Critical",
-      "Cvss": 9.0,
-      "Cves": [
-        "CVE-2026-58072"
-      ]
-    },
-    {
-      "Title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-05T05:51:09Z",
-      "Url": "http://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "Severity": "Critical",
-      "Cvss": 9.3,
-      "Cves": [
-        "CVE-2026-80325"
-      ]
-    },
-    {
-      "Title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-04T10:50:25Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-04T07:37:14Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
       "Severity": "High",
       "Cvss": null,
       "Cves": [
