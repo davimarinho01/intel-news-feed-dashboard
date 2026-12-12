@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-12-11T19:16:16Z",
-  "TotalArticles": 3145,
+  "GeneratedAt": "2026-12-12T17:56:48Z",
+  "TotalArticles": 3163,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1307
+      "Count": 1317
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1023
+      "Count": 1028
     },
     {
       "Source": "Dark Reading",
-      "Count": 473
+      "Count": 475
     },
     {
       "Source": "CISA Advisories",
-      "Count": 308
+      "Count": 309
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 102
+      "Count": 103
     },
     {
       "Severity": "High",
-      "Count": 238
+      "Count": 241
     },
     {
       "Severity": "Medium",
-      "Count": 1387
+      "Count": 1391
     },
     {
       "Severity": "Low",
-      "Count": 1418
+      "Count": 1428
     }
   ],
   "DailyTrend": {
@@ -204,7 +204,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12"
     ],
     "Datasets": [
       {
@@ -371,6 +372,7 @@
           9,
           12,
           12,
+          10,
           0
         ]
       },
@@ -538,7 +540,8 @@
           12,
           11,
           14,
-          9
+          11,
+          3
         ]
       },
       {
@@ -705,7 +708,8 @@
           5,
           5,
           5,
-          1
+          3,
+          0
         ]
       },
       {
@@ -872,6 +876,7 @@
           9,
           1,
           10,
+          1,
           0
         ]
       },
@@ -1039,7 +1044,8 @@
           0,
           1,
           0,
-          1
+          1,
+          0
         ]
       }
     ]
@@ -1058,34 +1064,22 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-142748",
-      "Count": 8,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
-    },
-    {
       "Cve": "CVE-2026-109619",
       "Count": 8,
       "Severity": "Medium",
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
+      "Cve": "CVE-2026-142748",
+      "Count": 8,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+    },
+    {
       "Cve": "CVE-2026-114938",
       "Count": 7,
-      "Severity": "High",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
-    },
-    {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
     },
     {
       "Cve": "CVE-2026-86950",
@@ -1094,26 +1088,38 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-18577",
-      "Count": 4,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-20079",
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+      "Cve": "CVE-2026-88771",
       "Count": 4,
       "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
+      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
+    },
+    {
+      "Cve": "CVE-2026-73570",
+      "Count": 4,
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 470
+      "Count": 474
     },
     {
       "Keyword": "critical",
-      "Count": 218
+      "Count": 220
     },
     {
       "Keyword": "malware",
@@ -1125,11 +1131,11 @@
     },
     {
       "Keyword": "ransomware",
-      "Count": 102
+      "Count": 103
     },
     {
       "Keyword": "vulnerability",
-      "Count": 76
+      "Count": 78
     },
     {
       "Keyword": "phishing",
@@ -1150,6 +1156,28 @@
   ],
   "RecentCritical": [
     {
+      "Title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-11T16:41:37Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "Severity": "Critical",
+      "Cvss": 9.1,
+      "Cves": [
+        "CVE-2026-140097"
+      ]
+    },
+    {
+      "Title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-11T13:37:18Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "Severity": "High",
+      "Cvss": 7.5,
+      "Cves": [
+        "CVE-2026-145705"
+      ]
+    },
+    {
       "Title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
       "Source": "BleepingComputer",
       "PublishedAt": "2026-12-11T09:34:17Z",
@@ -1158,6 +1186,28 @@
       "Cvss": null,
       "Cves": [
         null
+      ]
+    },
+    {
+      "Title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-11T09:19:37Z",
+      "Url": "http://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-11T05:03:54Z",
+      "Url": "http://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "Severity": "High",
+      "Cvss": 8.1,
+      "Cves": [
+        "CVE-2026-105519"
       ]
     },
     {
@@ -1271,10 +1321,10 @@
       ]
     },
     {
-      "Title": "Siemens Industrial Edge Management Pro/Virtual",
+      "Title": "Siemens Desigo CC, Siveillance Control",
       "Source": "CISA Advisories",
       "PublishedAt": "2026-12-08T12:00:00Z",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
       "Severity": "High",
       "Cvss": 8.1,
       "Cves": [
@@ -1282,10 +1332,10 @@
       ]
     },
     {
-      "Title": "Siemens Desigo CC, Siveillance Control",
+      "Title": "Siemens Industrial Edge Management Pro/Virtual",
       "Source": "CISA Advisories",
       "PublishedAt": "2026-12-08T12:00:00Z",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
       "Severity": "High",
       "Cvss": 8.1,
       "Cves": [
@@ -1323,50 +1373,6 @@
       "Cvss": 9.3,
       "Cves": [
         "CVE-2026-145693"
-      ]
-    },
-    {
-      "Title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-07T16:12:42Z",
-      "Url": "http://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      "Source": "Dark Reading",
-      "PublishedAt": "2026-12-07T15:55:18Z",
-      "Url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-07T09:34:17Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        "CVE-2026-139934"
-      ]
-    },
-    {
-      "Title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-07T08:30:41Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
       ]
     }
   ]
