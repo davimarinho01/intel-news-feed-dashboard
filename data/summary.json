@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-12-12T17:56:48Z",
-  "TotalArticles": 3163,
+  "GeneratedAt": "2026-12-13T17:20:09Z",
+  "TotalArticles": 3168,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1317
+      "Count": 1321
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1028
+      "Count": 1029
     },
     {
       "Source": "Dark Reading",
@@ -38,7 +38,7 @@
     },
     {
       "Severity": "Low",
-      "Count": 1428
+      "Count": 1433
     }
   ],
   "DailyTrend": {
@@ -205,7 +205,8 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-12"
+      "2026-12-12",
+      "2026-12-13"
     ],
     "Datasets": [
       {
@@ -373,6 +374,7 @@
           12,
           12,
           10,
+          4,
           0
         ]
       },
@@ -541,7 +543,8 @@
           11,
           14,
           11,
-          3
+          3,
+          1
         ]
       },
       {
@@ -709,6 +712,7 @@
           5,
           5,
           3,
+          0,
           0
         ]
       },
@@ -877,6 +881,7 @@
           1,
           10,
           1,
+          0,
           0
         ]
       },
@@ -1045,6 +1050,7 @@
           1,
           0,
           1,
+          0,
           0
         ]
       }
@@ -1055,7 +1061,7 @@
       "Cve": "CVE-2026-111497",
       "Count": 10,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
     },
     {
       "Cve": "CVE-2026-109618",
