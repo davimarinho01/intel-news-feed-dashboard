@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-12-13T17:20:09Z",
-  "TotalArticles": 3168,
+  "GeneratedAt": "2026-12-14T18:55:35Z",
+  "TotalArticles": 3178,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1321
+      "Count": 1322
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1029
+      "Count": 1036
     },
     {
       "Source": "Dark Reading",
-      "Count": 475
+      "Count": 476
     },
     {
       "Source": "CISA Advisories",
-      "Count": 309
+      "Count": 310
     },
     {
       "Source": "Krebs on Security",
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1391
+      "Count": 1395
     },
     {
       "Severity": "Low",
-      "Count": 1433
+      "Count": 1439
     }
   ],
   "DailyTrend": {
@@ -206,7 +206,8 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-12",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-14"
     ],
     "Datasets": [
       {
@@ -375,6 +376,7 @@
           12,
           10,
           4,
+          1,
           0
         ]
       },
@@ -544,7 +546,8 @@
           14,
           11,
           3,
-          1
+          1,
+          7
         ]
       },
       {
@@ -713,7 +716,8 @@
           5,
           3,
           0,
-          0
+          0,
+          1
         ]
       },
       {
@@ -882,7 +886,8 @@
           10,
           1,
           0,
-          0
+          0,
+          1
         ]
       },
       {
@@ -1051,6 +1056,7 @@
           0,
           1,
           0,
+          0,
           0
         ]
       }
@@ -1061,7 +1067,7 @@
       "Cve": "CVE-2026-111497",
       "Count": 10,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -1137,7 +1143,7 @@
     },
     {
       "Keyword": "ransomware",
-      "Count": 103
+      "Count": 104
     },
     {
       "Keyword": "vulnerability",
@@ -1145,7 +1151,7 @@
     },
     {
       "Keyword": "phishing",
-      "Count": 61
+      "Count": 63
     },
     {
       "Keyword": "code execution",
@@ -1327,10 +1333,10 @@
       ]
     },
     {
-      "Title": "Siemens Desigo CC, Siveillance Control",
+      "Title": "Siemens Industrial Edge Management Pro/Virtual",
       "Source": "CISA Advisories",
       "PublishedAt": "2026-12-08T12:00:00Z",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
       "Severity": "High",
       "Cvss": 8.1,
       "Cves": [
@@ -1338,10 +1344,10 @@
       ]
     },
     {
-      "Title": "Siemens Industrial Edge Management Pro/Virtual",
+      "Title": "Siemens Desigo CC, Siveillance Control",
       "Source": "CISA Advisories",
       "PublishedAt": "2026-12-08T12:00:00Z",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
       "Severity": "High",
       "Cvss": 8.1,
       "Cves": [
