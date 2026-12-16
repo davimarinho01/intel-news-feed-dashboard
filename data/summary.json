@@ -1,18 +1,18 @@
 {
-  "GeneratedAt": "2026-12-15T22:53:16Z",
-  "TotalArticles": 3228,
+  "GeneratedAt": "2026-12-16T14:09:02Z",
+  "TotalArticles": 3245,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1333
+      "Count": 1341
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1049
+      "Count": 1055
     },
     {
       "Source": "Dark Reading",
-      "Count": 482
+      "Count": 484
     },
     {
       "Source": "CISA Advisories",
@@ -20,25 +20,25 @@
     },
     {
       "Source": "Krebs on Security",
-      "Count": 34
+      "Count": 35
     }
   ],
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 104
+      "Count": 106
     },
     {
       "Severity": "High",
-      "Count": 245
+      "Count": 246
     },
     {
       "Severity": "Medium",
-      "Count": 1431
+      "Count": 1435
     },
     {
       "Severity": "Low",
-      "Count": 1448
+      "Count": 1458
     }
   ],
   "DailyTrend": {
@@ -208,7 +208,8 @@
       "2026-12-12",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "Datasets": [
       {
@@ -379,6 +380,7 @@
           4,
           1,
           11,
+          8,
           0
         ]
       },
@@ -550,7 +552,8 @@
           3,
           1,
           10,
-          10
+          11,
+          5
         ]
       },
       {
@@ -721,7 +724,8 @@
           0,
           0,
           3,
-          4
+          5,
+          1
         ]
       },
       {
@@ -892,7 +896,8 @@
           0,
           0,
           1,
-          20
+          20,
+          0
         ]
       },
       {
@@ -1063,23 +1068,24 @@
           0,
           0,
           0,
-          0
+          0,
+          1
         ]
       }
     ]
   },
   "TopCves": [
     {
+      "Cve": "CVE-2026-142748",
+      "Count": 11,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    },
+    {
       "Cve": "CVE-2026-111497",
       "Count": 11,
       "Severity": "Medium",
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-    },
-    {
-      "Cve": "CVE-2026-142748",
-      "Count": 10,
-      "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -1100,6 +1106,12 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
+    },
+    {
       "Cve": "CVE-2026-21589",
       "Count": 5,
       "Severity": "Medium",
@@ -1112,32 +1124,26 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
-    },
-    {
-      "Cve": "CVE-2026-88771",
-      "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
-    },
-    {
-      "Cve": "CVE-2026-82329",
+      "Cve": "CVE-2026-105133",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
+      "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
+    },
+    {
+      "Cve": "CVE-2026-104935",
+      "Count": 4,
+      "Severity": "High",
+      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 479
+      "Count": 482
     },
     {
       "Keyword": "critical",
-      "Count": 222
+      "Count": 224
     },
     {
       "Keyword": "malware",
@@ -1149,7 +1155,7 @@
     },
     {
       "Keyword": "ransomware",
-      "Count": 105
+      "Count": 106
     },
     {
       "Keyword": "vulnerability",
@@ -1157,7 +1163,7 @@
     },
     {
       "Keyword": "phishing",
-      "Count": 64
+      "Count": 65
     },
     {
       "Keyword": "code execution",
@@ -1174,6 +1180,28 @@
   ],
   "RecentCritical": [
     {
+      "Title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "Source": "Krebs on Security",
+      "PublishedAt": "2026-12-16T03:00:29Z",
+      "Url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-15T12:35:00Z",
+      "Url": "http://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "Severity": "Critical",
+      "Cvss": 9.4,
+      "Cves": [
+        "CVE-2026-141110"
+      ]
+    },
+    {
       "Title": "Siemens Private Mendix Platform",
       "Source": "CISA Advisories",
       "PublishedAt": "2026-12-15T12:00:00Z",
@@ -1182,6 +1210,17 @@
       "Cvss": 8.1,
       "Cves": [
         "CVE-2026-114938"
+      ]
+    },
+    {
+      "Title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-15T09:27:30Z",
+      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "Severity": "Critical",
+      "Cvss": 9.8,
+      "Cves": [
+        "CVE-2026-142748"
       ]
     },
     {
@@ -1358,39 +1397,6 @@
       "Cvss": 9.8,
       "Cves": [
         "CVE-2026-142748"
-      ]
-    },
-    {
-      "Title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "Source": "Krebs on Security",
-      "PublishedAt": "2026-12-09T00:42:14Z",
-      "Url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-      "Source": "Dark Reading",
-      "PublishedAt": "2026-12-08T22:35:06Z",
-      "Url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days ",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-08T19:03:53Z",
-      "Url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
       ]
     }
   ]
