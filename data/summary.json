@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-12-16T14:09:02Z",
-  "TotalArticles": 3245,
+  "GeneratedAt": "2026-12-17T09:32:22Z",
+  "TotalArticles": 3273,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1341
+      "Count": 1353
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1055
+      "Count": 1065
     },
     {
       "Source": "Dark Reading",
-      "Count": 484
+      "Count": 489
     },
     {
       "Source": "CISA Advisories",
-      "Count": 330
+      "Count": 331
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 106
+      "Count": 109
     },
     {
       "Severity": "High",
-      "Count": 246
+      "Count": 247
     },
     {
       "Severity": "Medium",
-      "Count": 1435
+      "Count": 1450
     },
     {
       "Severity": "Low",
-      "Count": 1458
+      "Count": 1467
     }
   ],
   "DailyTrend": {
@@ -209,7 +209,8 @@
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "Datasets": [
       {
@@ -381,6 +382,7 @@
           1,
           11,
           8,
+          12,
           0
         ]
       },
@@ -553,7 +555,8 @@
           1,
           10,
           11,
-          5
+          14,
+          1
         ]
       },
       {
@@ -724,6 +727,7 @@
           0,
           0,
           3,
+          5,
           5,
           1
         ]
@@ -897,6 +901,7 @@
           0,
           1,
           20,
+          1,
           0
         ]
       },
@@ -1069,7 +1074,8 @@
           0,
           0,
           0,
-          1
+          1,
+          0
         ]
       }
     ]
@@ -1094,16 +1100,16 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-114938",
-      "Count": 8,
-      "Severity": "High",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
-    },
-    {
       "Cve": "CVE-2026-109619",
       "Count": 8,
       "Severity": "Medium",
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
+    },
+    {
+      "Cve": "CVE-2026-114938",
+      "Count": 8,
+      "Severity": "High",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
     },
     {
       "Cve": "CVE-2026-88772",
@@ -1112,38 +1118,38 @@
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
       "Cve": "CVE-2026-86950",
       "Count": 5,
       "Severity": "High",
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-105133",
-      "Count": 4,
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
       "Severity": "Medium",
-      "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-104935",
+      "Cve": "CVE-2026-88771",
       "Count": 4,
-      "Severity": "High",
-      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
+    },
+    {
+      "Cve": "CVE-2026-76504",
+      "Count": 4,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 482
+      "Count": 490
     },
     {
       "Keyword": "critical",
-      "Count": 224
+      "Count": 228
     },
     {
       "Keyword": "malware",
@@ -1167,7 +1173,7 @@
     },
     {
       "Keyword": "code execution",
-      "Count": 44
+      "Count": 45
     },
     {
       "Keyword": "leak",
@@ -1175,10 +1181,54 @@
     },
     {
       "Keyword": "cvss",
-      "Count": 30
+      "Count": 32
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-16T19:04:36Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-16T18:49:03Z",
+      "Url": "http://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "Severity": "Critical",
+      "Cvss": 10.0,
+      "Cves": [
+        "CVE-2026-131524"
+      ]
+    },
+    {
+      "Title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-16T10:24:02Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "Severity": "Critical",
+      "Cvss": 10.0,
+      "Cves": [
+        "CVE-2026-120017"
+      ]
+    },
+    {
+      "Title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-16T05:46:48Z",
+      "Url": "http://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "Severity": "Critical",
+      "Cvss": 9.8,
+      "Cves": [
+        "CVE-2026-123903"
+      ]
+    },
     {
       "Title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "Source": "Krebs on Security",
@@ -1353,50 +1403,6 @@
       "Cvss": 8.3,
       "Cves": [
         "CVE-2026-0342"
-      ]
-    },
-    {
-      "Title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-10T14:00:57Z",
-      "Url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "Title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-10T09:44:22Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-09T14:54:01Z",
-      "Url": "http://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "Severity": "High",
-      "Cvss": 7.8,
-      "Cves": [
-        "CVE-2026-136270"
-      ]
-    },
-    {
-      "Title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-09T11:26:24Z",
-      "Url": "http://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-142748"
       ]
     }
   ]
