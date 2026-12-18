@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-12-17T09:32:22Z",
-  "TotalArticles": 3273,
+  "GeneratedAt": "2026-12-18T09:22:13Z",
+  "TotalArticles": 3315,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1353
+      "Count": 1368
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1065
+      "Count": 1078
     },
     {
       "Source": "Dark Reading",
-      "Count": 489
+      "Count": 491
     },
     {
       "Source": "CISA Advisories",
-      "Count": 331
+      "Count": 343
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 109
+      "Count": 110
     },
     {
       "Severity": "High",
-      "Count": 247
+      "Count": 248
     },
     {
       "Severity": "Medium",
-      "Count": 1450
+      "Count": 1479
     },
     {
       "Severity": "Low",
-      "Count": 1467
+      "Count": 1478
     }
   ],
   "DailyTrend": {
@@ -210,7 +210,8 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "Datasets": [
       {
@@ -383,6 +384,7 @@
           11,
           8,
           12,
+          15,
           0
         ]
       },
@@ -556,7 +558,8 @@
           10,
           11,
           14,
-          1
+          12,
+          2
         ]
       },
       {
@@ -729,7 +732,8 @@
           3,
           5,
           5,
-          1
+          3,
+          0
         ]
       },
       {
@@ -902,6 +906,7 @@
           1,
           20,
           1,
+          12,
           0
         ]
       },
@@ -1075,6 +1080,7 @@
           0,
           0,
           1,
+          0,
           0
         ]
       }
@@ -1112,6 +1118,12 @@
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
     },
     {
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
       "Cve": "CVE-2026-88772",
       "Count": 5,
       "Severity": "Critical",
@@ -1124,36 +1136,30 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
+      "Cve": "CVE-2026-85706",
+      "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
     },
     {
-      "Cve": "CVE-2026-88771",
+      "Cve": "CVE-2026-18577",
       "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
-    },
-    {
-      "Cve": "CVE-2026-76504",
-      "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/10/cisa-adds-exploited-cisco-catalyst-sd.html"
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 490
+      "Count": 499
     },
     {
       "Keyword": "critical",
-      "Count": 228
+      "Count": 237
     },
     {
       "Keyword": "malware",
-      "Count": 166
+      "Count": 168
     },
     {
       "Keyword": "zero-day",
@@ -1161,7 +1167,7 @@
     },
     {
       "Keyword": "ransomware",
-      "Count": 106
+      "Count": 107
     },
     {
       "Keyword": "vulnerability",
@@ -1169,11 +1175,11 @@
     },
     {
       "Keyword": "phishing",
-      "Count": 65
+      "Count": 66
     },
     {
       "Keyword": "code execution",
-      "Count": 45
+      "Count": 47
     },
     {
       "Keyword": "leak",
@@ -1185,6 +1191,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-17T07:14:15Z",
+      "Url": "http://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-17T05:16:22Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "Severity": "Critical",
+      "Cvss": 9.8,
+      "Cves": [
+        "CVE-2026-142383"
+      ]
+    },
     {
       "Title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
       "Source": "BleepingComputer",
@@ -1381,28 +1409,6 @@
       "Cvss": null,
       "Cves": [
         null
-      ]
-    },
-    {
-      "Title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-10T18:44:25Z",
-      "Url": "http://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "Severity": "Critical",
-      "Cvss": 9.6,
-      "Cves": [
-        "CVE-2026-147577"
-      ]
-    },
-    {
-      "Title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-10T18:18:28Z",
-      "Url": "http://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "Severity": "High",
-      "Cvss": 8.3,
-      "Cves": [
-        "CVE-2026-0342"
       ]
     }
   ]
