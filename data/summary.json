@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-12-18T09:22:13Z",
-  "TotalArticles": 3315,
+  "GeneratedAt": "2026-12-19T09:00:28Z",
+  "TotalArticles": 3340,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1368
+      "Count": 1380
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1078
+      "Count": 1085
     },
     {
       "Source": "Dark Reading",
-      "Count": 491
+      "Count": 496
     },
     {
       "Source": "CISA Advisories",
-      "Count": 343
+      "Count": 344
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 110
+      "Count": 114
     },
     {
       "Severity": "High",
-      "Count": 248
+      "Count": 249
     },
     {
       "Severity": "Medium",
-      "Count": 1479
+      "Count": 1487
     },
     {
       "Severity": "Low",
-      "Count": 1478
+      "Count": 1490
     }
   ],
   "DailyTrend": {
@@ -385,7 +385,7 @@
           8,
           12,
           15,
-          0
+          12
         ]
       },
       {
@@ -559,7 +559,7 @@
           11,
           14,
           12,
-          2
+          9
         ]
       },
       {
@@ -732,8 +732,8 @@
           3,
           5,
           5,
-          3,
-          0
+          4,
+          4
         ]
       },
       {
@@ -907,7 +907,7 @@
           20,
           1,
           12,
-          0
+          1
         ]
       },
       {
@@ -1088,16 +1088,16 @@
   },
   "TopCves": [
     {
-      "Cve": "CVE-2026-142748",
-      "Count": 11,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
-    },
-    {
       "Cve": "CVE-2026-111497",
       "Count": 11,
       "Severity": "Medium",
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+    },
+    {
+      "Cve": "CVE-2026-142748",
+      "Count": 11,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -1124,38 +1124,38 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
-    },
-    {
       "Cve": "CVE-2026-86950",
       "Count": 5,
       "Severity": "High",
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-85706",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.darkreading.com/cyberattacks-data-breaches/maximum-severity-gitlab-flaw-supply-chains-risk"
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-18577",
+      "Cve": "CVE-2026-82329",
       "Count": 4,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
+      "Severity": "Medium",
+      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
+    },
+    {
+      "Cve": "CVE-2026-20079",
+      "Count": 4,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 499
+      "Count": 505
     },
     {
       "Keyword": "critical",
-      "Count": 237
+      "Count": 242
     },
     {
       "Keyword": "malware",
@@ -1163,7 +1163,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 134
+      "Count": 135
     },
     {
       "Keyword": "ransomware",
@@ -1171,7 +1171,7 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 78
+      "Count": 80
     },
     {
       "Keyword": "phishing",
@@ -1179,18 +1179,73 @@
     },
     {
       "Keyword": "code execution",
-      "Count": 47
+      "Count": 49
     },
     {
       "Keyword": "leak",
-      "Count": 41
+      "Count": 42
     },
     {
       "Keyword": "cvss",
-      "Count": 32
+      "Count": 33
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-18T17:44:35Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "Severity": "Critical",
+      "Cvss": 9.0,
+      "Cves": [
+        "CVE-2026-146888"
+      ]
+    },
+    {
+      "Title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-18T11:24:48Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-18T08:56:08Z",
+      "Url": "http://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "Severity": "Critical",
+      "Cvss": 9.5,
+      "Cves": [
+        "CVE-2026-133146"
+      ]
+    },
+    {
+      "Title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-18T05:21:43Z",
+      "Url": "http://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "Severity": "Critical",
+      "Cvss": 9.3,
+      "Cves": [
+        "CVE-2026-138442"
+      ]
+    },
+    {
+      "Title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-18T05:21:26Z",
+      "Url": "http://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "Severity": "Critical",
+      "Cvss": 9.8,
+      "Cves": [
+        "CVE-2026-152654"
+      ]
+    },
     {
       "Title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
       "Source": "The Hacker News",
@@ -1354,61 +1409,6 @@
       "Cvss": 9.1,
       "Cves": [
         "CVE-2026-140097"
-      ]
-    },
-    {
-      "Title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-11T13:37:18Z",
-      "Url": "http://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "Severity": "High",
-      "Cvss": 7.5,
-      "Cves": [
-        "CVE-2026-145705"
-      ]
-    },
-    {
-      "Title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-11T09:34:17Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-11T09:19:37Z",
-      "Url": "http://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-11T05:03:54Z",
-      "Url": "http://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "Severity": "High",
-      "Cvss": 8.1,
-      "Cves": [
-        "CVE-2026-105519"
-      ]
-    },
-    {
-      "Title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-10T20:18:19Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
       ]
     }
   ]
