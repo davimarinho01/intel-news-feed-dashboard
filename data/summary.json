@@ -1,6 +1,6 @@
 {
-  "GeneratedAt": "2026-12-20T09:12:34Z",
-  "TotalArticles": 3345,
+  "GeneratedAt": "2026-12-21T10:20:34Z",
+  "TotalArticles": 3348,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
@@ -8,11 +8,11 @@
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1087
+      "Count": 1089
     },
     {
       "Source": "Dark Reading",
-      "Count": 496
+      "Count": 497
     },
     {
       "Source": "CISA Advisories",
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1490
+      "Count": 1491
     },
     {
       "Severity": "Low",
-      "Count": 1492
+      "Count": 1494
     }
   ],
   "DailyTrend": {
@@ -212,7 +212,9 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21"
     ],
     "Datasets": [
       {
@@ -387,7 +389,9 @@
           12,
           15,
           12,
-          3
+          3,
+          0,
+          0
         ]
       },
       {
@@ -562,7 +566,9 @@
           14,
           12,
           9,
-          2
+          2,
+          1,
+          1
         ]
       },
       {
@@ -736,7 +742,9 @@
           5,
           5,
           4,
-          4,
+          5,
+          0,
+          0,
           0
         ]
       },
@@ -912,6 +920,8 @@
           1,
           12,
           1,
+          0,
+          0,
           0
         ]
       },
@@ -1087,6 +1097,8 @@
           1,
           0,
           0,
+          0,
+          0,
           0
         ]
       }
@@ -1157,11 +1169,11 @@
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 506
+      "Count": 507
     },
     {
       "Keyword": "critical",
-      "Count": 243
+      "Count": 244
     },
     {
       "Keyword": "malware",
