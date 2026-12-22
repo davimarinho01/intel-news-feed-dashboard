@@ -1,18 +1,18 @@
 {
-  "GeneratedAt": "2026-12-21T10:20:34Z",
-  "TotalArticles": 3348,
+  "GeneratedAt": "2026-12-22T09:59:30Z",
+  "TotalArticles": 3375,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1383
+      "Count": 1393
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1089
+      "Count": 1098
     },
     {
       "Source": "Dark Reading",
-      "Count": 497
+      "Count": 504
     },
     {
       "Source": "CISA Advisories",
@@ -20,7 +20,7 @@
     },
     {
       "Source": "Krebs on Security",
-      "Count": 35
+      "Count": 36
     }
   ],
   "SeverityBreakdown": [
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1491
+      "Count": 1498
     },
     {
       "Severity": "Low",
-      "Count": 1494
+      "Count": 1514
     }
   ],
   "DailyTrend": {
@@ -214,7 +214,8 @@
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "Datasets": [
       {
@@ -391,6 +392,7 @@
           12,
           3,
           0,
+          10,
           0
         ]
       },
@@ -568,6 +570,7 @@
           9,
           2,
           1,
+          9,
           1
         ]
       },
@@ -745,6 +748,7 @@
           5,
           0,
           0,
+          7,
           0
         ]
       },
@@ -920,6 +924,7 @@
           1,
           12,
           1,
+          0,
           0,
           0,
           0
@@ -1099,6 +1104,7 @@
           0,
           0,
           0,
+          1,
           0
         ]
       }
@@ -1177,7 +1183,7 @@
     },
     {
       "Keyword": "malware",
-      "Count": 169
+      "Count": 171
     },
     {
       "Keyword": "zero-day",
@@ -1193,11 +1199,11 @@
     },
     {
       "Keyword": "phishing",
-      "Count": 66
+      "Count": 68
     },
     {
       "Keyword": "code execution",
-      "Count": 49
+      "Count": 50
     },
     {
       "Keyword": "leak",
