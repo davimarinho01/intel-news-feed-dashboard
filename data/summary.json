@@ -1,22 +1,22 @@
 {
-  "GeneratedAt": "2026-12-22T09:59:30Z",
-  "TotalArticles": 3375,
+  "GeneratedAt": "2026-12-23T09:46:19Z",
+  "TotalArticles": 3398,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1393
+      "Count": 1403
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1098
+      "Count": 1107
     },
     {
       "Source": "Dark Reading",
-      "Count": 504
+      "Count": 507
     },
     {
       "Source": "CISA Advisories",
-      "Count": 344
+      "Count": 345
     },
     {
       "Source": "Krebs on Security",
@@ -30,15 +30,15 @@
     },
     {
       "Severity": "High",
-      "Count": 249
+      "Count": 251
     },
     {
       "Severity": "Medium",
-      "Count": 1498
+      "Count": 1505
     },
     {
       "Severity": "Low",
-      "Count": 1514
+      "Count": 1528
     }
   ],
   "DailyTrend": {
@@ -215,7 +215,8 @@
       "2026-12-19",
       "2026-12-20",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "Datasets": [
       {
@@ -392,6 +393,7 @@
           12,
           3,
           0,
+          10,
           10,
           0
         ]
@@ -571,6 +573,7 @@
           2,
           1,
           9,
+          9,
           1
         ]
       },
@@ -748,7 +751,8 @@
           5,
           0,
           0,
-          7,
+          8,
+          2,
           0
         ]
       },
@@ -927,6 +931,7 @@
           0,
           0,
           0,
+          1,
           0
         ]
       },
@@ -1105,6 +1110,7 @@
           0,
           0,
           1,
+          0,
           0
         ]
       }
@@ -1112,26 +1118,20 @@
   },
   "TopCves": [
     {
-      "Cve": "CVE-2026-111497",
-      "Count": 11,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-    },
-    {
       "Cve": "CVE-2026-142748",
       "Count": 11,
       "Severity": "Critical",
       "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
     },
     {
-      "Cve": "CVE-2026-109618",
-      "Count": 9,
+      "Cve": "CVE-2026-111497",
+      "Count": 11,
       "Severity": "Medium",
-      "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
     },
     {
-      "Cve": "CVE-2026-109619",
-      "Count": 8,
+      "Cve": "CVE-2026-109618",
+      "Count": 9,
       "Severity": "Medium",
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
@@ -1142,16 +1142,10 @@
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
     },
     {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
+      "Cve": "CVE-2026-109619",
+      "Count": 8,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-      "Cve": "CVE-2026-86950",
-      "Count": 5,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+      "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
       "Cve": "CVE-2026-88772",
@@ -1160,26 +1154,38 @@
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
+      "Cve": "CVE-2026-86950",
+      "Count": 5,
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+    },
+    {
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
       "Cve": "CVE-2026-82329",
       "Count": 4,
       "Severity": "Medium",
       "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
     },
     {
-      "Cve": "CVE-2026-20079",
+      "Cve": "CVE-2026-5430",
       "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
+      "Severity": "Medium",
+      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 507
+      "Count": 511
     },
     {
       "Keyword": "critical",
-      "Count": 244
+      "Count": 245
     },
     {
       "Keyword": "malware",
@@ -1187,7 +1193,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 135
+      "Count": 137
     },
     {
       "Keyword": "ransomware",
@@ -1195,11 +1201,11 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 80
+      "Count": 81
     },
     {
       "Keyword": "phishing",
-      "Count": 68
+      "Count": 69
     },
     {
       "Keyword": "code execution",
@@ -1215,6 +1221,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-22T10:05:05Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-22T02:39:40Z",
+      "Url": "http://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "Severity": "High",
+      "Cvss": 7.0,
+      "Cves": [
+        "CVE-2026-145459"
+      ]
+    },
     {
       "Title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
       "Source": "The Hacker News",
@@ -1407,28 +1435,6 @@
       "Source": "The Hacker News",
       "PublishedAt": "2026-12-14T07:57:25Z",
       "Url": "http://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "Severity": "Critical",
-      "Cvss": 9.1,
-      "Cves": [
-        "CVE-2026-140097"
-      ]
-    },
-    {
-      "Title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-14T07:48:35Z",
-      "Url": "http://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-11T16:41:37Z",
-      "Url": "http://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
       "Severity": "Critical",
       "Cvss": 9.1,
       "Cves": [
