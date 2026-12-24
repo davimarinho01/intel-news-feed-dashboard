@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-12-23T09:46:19Z",
-  "TotalArticles": 3398,
+  "GeneratedAt": "2026-12-24T10:01:36Z",
+  "TotalArticles": 3421,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1403
+      "Count": 1416
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1107
+      "Count": 1116
     },
     {
       "Source": "Dark Reading",
@@ -16,7 +16,7 @@
     },
     {
       "Source": "CISA Advisories",
-      "Count": 345
+      "Count": 346
     },
     {
       "Source": "Krebs on Security",
@@ -30,15 +30,15 @@
     },
     {
       "Severity": "High",
-      "Count": 251
+      "Count": 252
     },
     {
       "Severity": "Medium",
-      "Count": 1505
+      "Count": 1515
     },
     {
       "Severity": "Low",
-      "Count": 1528
+      "Count": 1540
     }
   ],
   "DailyTrend": {
@@ -216,7 +216,8 @@
       "2026-12-20",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-24"
     ],
     "Datasets": [
       {
@@ -395,6 +396,7 @@
           0,
           10,
           10,
+          13,
           0
         ]
       },
@@ -572,6 +574,7 @@
           9,
           2,
           1,
+          9,
           9,
           9,
           1
@@ -753,6 +756,7 @@
           0,
           8,
           2,
+          0,
           0
         ]
       },
@@ -931,6 +935,7 @@
           0,
           0,
           0,
+          1,
           1,
           0
         ]
@@ -1111,6 +1116,7 @@
           0,
           1,
           0,
+          0,
           0
         ]
       }
@@ -1148,16 +1154,16 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-88772",
-      "Count": 5,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
-    },
-    {
       "Cve": "CVE-2026-86950",
       "Count": 5,
       "Severity": "High",
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+    },
+    {
+      "Cve": "CVE-2026-88772",
+      "Count": 5,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
       "Cve": "CVE-2026-21589",
@@ -1166,34 +1172,34 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-82329",
+      "Cve": "CVE-2026-20079",
       "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
     },
     {
-      "Cve": "CVE-2026-5430",
+      "Cve": "CVE-2026-59310",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 511
+      "Count": 514
     },
     {
       "Keyword": "critical",
-      "Count": 245
+      "Count": 248
     },
     {
       "Keyword": "malware",
-      "Count": 171
+      "Count": 173
     },
     {
       "Keyword": "zero-day",
-      "Count": 137
+      "Count": 138
     },
     {
       "Keyword": "ransomware",
@@ -1201,7 +1207,7 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 81
+      "Count": 82
     },
     {
       "Keyword": "phishing",
@@ -1221,6 +1227,17 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-23T09:34:17Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
     {
       "Title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
       "Source": "BleepingComputer",
@@ -1428,17 +1445,6 @@
       "Cvss": null,
       "Cves": [
         null
-      ]
-    },
-    {
-      "Title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-14T07:57:25Z",
-      "Url": "http://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "Severity": "Critical",
-      "Cvss": 9.1,
-      "Cves": [
-        "CVE-2026-140097"
       ]
     }
   ]
