@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-12-24T10:01:36Z",
-  "TotalArticles": 3421,
+  "GeneratedAt": "2026-12-25T10:08:54Z",
+  "TotalArticles": 3432,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1416
+      "Count": 1423
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1116
+      "Count": 1120
     },
     {
       "Source": "Dark Reading",
@@ -26,11 +26,11 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 114
+      "Count": 116
     },
     {
       "Severity": "High",
-      "Count": 252
+      "Count": 254
     },
     {
       "Severity": "Medium",
@@ -38,7 +38,7 @@
     },
     {
       "Severity": "Low",
-      "Count": 1540
+      "Count": 1547
     }
   ],
   "DailyTrend": {
@@ -397,7 +397,7 @@
           10,
           10,
           13,
-          0
+          7
         ]
       },
       {
@@ -577,7 +577,7 @@
           9,
           9,
           9,
-          1
+          5
         ]
       },
       {
@@ -1142,28 +1142,28 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-114938",
-      "Count": 8,
-      "Severity": "High",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
-    },
-    {
       "Cve": "CVE-2026-109619",
       "Count": 8,
       "Severity": "Medium",
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-86950",
-      "Count": 5,
+      "Cve": "CVE-2026-114938",
+      "Count": 8,
       "Severity": "High",
-      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
     },
     {
       "Cve": "CVE-2026-88772",
       "Count": 5,
       "Severity": "Critical",
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
+    },
+    {
+      "Cve": "CVE-2026-86950",
+      "Count": 5,
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
       "Cve": "CVE-2026-21589",
@@ -1178,20 +1178,20 @@
       "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
     },
     {
-      "Cve": "CVE-2026-59310",
+      "Cve": "CVE-2026-105133",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 514
+      "Count": 517
     },
     {
       "Keyword": "critical",
-      "Count": 248
+      "Count": 249
     },
     {
       "Keyword": "malware",
@@ -1199,7 +1199,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 138
+      "Count": 140
     },
     {
       "Keyword": "ransomware",
@@ -1223,10 +1223,54 @@
     },
     {
       "Keyword": "cvss",
-      "Count": 33
+      "Count": 34
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-24T16:02:30Z",
+      "Url": "http://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-24T13:02:50Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-24T09:24:16Z",
+      "Url": "http://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "Severity": "Critical",
+      "Cvss": 9.2,
+      "Cves": [
+        "CVE-2026-107101"
+      ]
+    },
+    {
+      "Title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-24T05:48:28Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "Severity": "Critical",
+      "Cvss": 9.1,
+      "Cves": [
+        "CVE-2026-156441"
+      ]
+    },
     {
       "Title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
       "Source": "BleepingComputer",
@@ -1401,50 +1445,6 @@
       "Cvss": 9.4,
       "Cves": [
         "CVE-2026-141110"
-      ]
-    },
-    {
-      "Title": "Siemens Private Mendix Platform",
-      "Source": "CISA Advisories",
-      "PublishedAt": "2026-12-15T12:00:00Z",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-      "Severity": "High",
-      "Cvss": 8.1,
-      "Cves": [
-        "CVE-2026-114938"
-      ]
-    },
-    {
-      "Title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-15T09:27:30Z",
-      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-142748"
-      ]
-    },
-    {
-      "Title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-14T15:37:39Z",
-      "Url": "http://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-14T13:16:33Z",
-      "Url": "http://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
       ]
     }
   ]
