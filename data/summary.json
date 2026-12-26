@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-12-25T10:08:54Z",
-  "TotalArticles": 3432,
+  "GeneratedAt": "2026-12-26T09:39:45Z",
+  "TotalArticles": 3442,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1423
+      "Count": 1432
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1120
+      "Count": 1121
     },
     {
       "Source": "Dark Reading",
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1515
+      "Count": 1519
     },
     {
       "Severity": "Low",
-      "Count": 1547
+      "Count": 1553
     }
   ],
   "DailyTrend": {
@@ -217,7 +217,8 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-25"
     ],
     "Datasets": [
       {
@@ -397,7 +398,8 @@
           10,
           10,
           13,
-          7
+          7,
+          9
         ]
       },
       {
@@ -577,7 +579,8 @@
           9,
           9,
           9,
-          5
+          5,
+          1
         ]
       },
       {
@@ -756,6 +759,7 @@
           0,
           8,
           2,
+          0,
           0,
           0
         ]
@@ -937,6 +941,7 @@
           0,
           1,
           1,
+          0,
           0
         ]
       },
@@ -1117,6 +1122,7 @@
           1,
           0,
           0,
+          0,
           0
         ]
       }
@@ -1124,16 +1130,16 @@
   },
   "TopCves": [
     {
-      "Cve": "CVE-2026-142748",
-      "Count": 11,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
-    },
-    {
       "Cve": "CVE-2026-111497",
       "Count": 11,
       "Severity": "Medium",
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+    },
+    {
+      "Cve": "CVE-2026-142748",
+      "Count": 11,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -1154,6 +1160,12 @@
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
     },
     {
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
       "Cve": "CVE-2026-88772",
       "Count": 5,
       "Severity": "Critical",
@@ -1166,32 +1178,26 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-      "Cve": "CVE-2026-20079",
-      "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
-    },
-    {
-      "Cve": "CVE-2026-105133",
+      "Cve": "CVE-2026-82329",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "http://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html"
+      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
+    },
+    {
+      "Cve": "CVE-2026-104935",
+      "Count": 4,
+      "Severity": "High",
+      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 517
+      "Count": 518
     },
     {
       "Keyword": "critical",
-      "Count": 249
+      "Count": 250
     },
     {
       "Keyword": "malware",
@@ -1219,7 +1225,7 @@
     },
     {
       "Keyword": "leak",
-      "Count": 42
+      "Count": 43
     },
     {
       "Keyword": "cvss",
