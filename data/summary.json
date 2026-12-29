@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-12-28T11:06:19Z",
-  "TotalArticles": 3449,
+  "GeneratedAt": "2026-12-29T10:42:00Z",
+  "TotalArticles": 3470,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1434
+      "Count": 1444
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1126
+      "Count": 1136
     },
     {
       "Source": "Dark Reading",
@@ -16,7 +16,7 @@
     },
     {
       "Source": "CISA Advisories",
-      "Count": 346
+      "Count": 347
     },
     {
       "Source": "Krebs on Security",
@@ -30,15 +30,15 @@
     },
     {
       "Severity": "High",
-      "Count": 254
+      "Count": 256
     },
     {
       "Severity": "Medium",
-      "Count": 1520
+      "Count": 1526
     },
     {
       "Severity": "Low",
-      "Count": 1559
+      "Count": 1572
     }
   ],
   "DailyTrend": {
@@ -220,7 +220,9 @@
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29"
     ],
     "Datasets": [
       {
@@ -403,6 +405,8 @@
           7,
           9,
           2,
+          0,
+          10,
           0
         ]
       },
@@ -586,6 +590,8 @@
           5,
           1,
           3,
+          2,
+          8,
           2
         ]
       },
@@ -765,6 +771,8 @@
           0,
           8,
           2,
+          0,
+          0,
           0,
           0,
           0,
@@ -952,6 +960,8 @@
           0,
           0,
           0,
+          0,
+          1,
           0
         ]
       },
@@ -1135,6 +1145,8 @@
           0,
           0,
           0,
+          0,
+          0,
           0
         ]
       }
@@ -1142,16 +1154,16 @@
   },
   "TopCves": [
     {
-      "Cve": "CVE-2026-111497",
-      "Count": 11,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-    },
-    {
       "Cve": "CVE-2026-142748",
       "Count": 11,
       "Severity": "Critical",
       "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+    },
+    {
+      "Cve": "CVE-2026-111497",
+      "Count": 11,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -1160,16 +1172,22 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
+      "Cve": "CVE-2026-114938",
+      "Count": 8,
+      "Severity": "High",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+    },
+    {
       "Cve": "CVE-2026-109619",
       "Count": 8,
       "Severity": "Medium",
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-114938",
-      "Count": 8,
+      "Cve": "CVE-2026-86950",
+      "Count": 5,
       "Severity": "High",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
       "Cve": "CVE-2026-21589",
@@ -1184,32 +1202,26 @@
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-86950",
-      "Count": 5,
+      "Cve": "CVE-2026-73570",
+      "Count": 4,
       "Severity": "High",
-      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
+      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
     },
     {
-      "Cve": "CVE-2026-82329",
+      "Cve": "CVE-2026-59310",
       "Count": 4,
       "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
-    },
-    {
-      "Cve": "CVE-2026-104935",
-      "Count": 4,
-      "Severity": "High",
-      "Url": "https://www.darkreading.com/vulnerabilities-threats/ivanti-ics-zero-day-attacks-vendor-patching"
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 519
+      "Count": 523
     },
     {
       "Keyword": "critical",
-      "Count": 250
+      "Count": 252
     },
     {
       "Keyword": "malware",
@@ -1217,7 +1229,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 140
+      "Count": 141
     },
     {
       "Keyword": "ransomware",
@@ -1245,6 +1257,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-28T19:59:35Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-28T17:00:39Z",
+      "Url": "http://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
     {
       "Title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "Source": "The Hacker News",
@@ -1441,28 +1475,6 @@
       "Cvss": 9.8,
       "Cves": [
         "CVE-2026-123903"
-      ]
-    },
-    {
-      "Title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-      "Source": "Krebs on Security",
-      "PublishedAt": "2026-12-16T03:00:29Z",
-      "Url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-15T12:35:00Z",
-      "Url": "http://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "Severity": "Critical",
-      "Cvss": 9.4,
-      "Cves": [
-        "CVE-2026-141110"
       ]
     }
   ]
