@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-12-29T10:42:00Z",
-  "TotalArticles": 3470,
+  "GeneratedAt": "2026-12-30T10:30:00Z",
+  "TotalArticles": 3496,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1444
+      "Count": 1459
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1136
+      "Count": 1145
     },
     {
       "Source": "Dark Reading",
@@ -16,29 +16,29 @@
     },
     {
       "Source": "CISA Advisories",
-      "Count": 347
+      "Count": 348
     },
     {
       "Source": "Krebs on Security",
-      "Count": 36
+      "Count": 37
     }
   ],
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 116
+      "Count": 117
     },
     {
       "Severity": "High",
-      "Count": 256
+      "Count": 259
     },
     {
       "Severity": "Medium",
-      "Count": 1526
+      "Count": 1534
     },
     {
       "Severity": "Low",
-      "Count": 1572
+      "Count": 1586
     }
   ],
   "DailyTrend": {
@@ -222,7 +222,8 @@
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "Datasets": [
       {
@@ -407,6 +408,7 @@
           2,
           0,
           10,
+          15,
           0
         ]
       },
@@ -592,6 +594,7 @@
           3,
           2,
           8,
+          9,
           2
         ]
       },
@@ -771,6 +774,7 @@
           0,
           8,
           2,
+          0,
           0,
           0,
           0,
@@ -962,6 +966,7 @@
           0,
           0,
           1,
+          1,
           0
         ]
       },
@@ -1147,6 +1152,7 @@
           0,
           0,
           0,
+          1,
           0
         ]
       }
@@ -1154,16 +1160,16 @@
   },
   "TopCves": [
     {
-      "Cve": "CVE-2026-142748",
-      "Count": 11,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
-    },
-    {
       "Cve": "CVE-2026-111497",
       "Count": 11,
       "Severity": "Medium",
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+    },
+    {
+      "Cve": "CVE-2026-142748",
+      "Count": 11,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
     },
     {
       "Cve": "CVE-2026-109618",
@@ -1184,12 +1190,6 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-86950",
-      "Count": 5,
-      "Severity": "High",
-      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
-    },
-    {
       "Cve": "CVE-2026-21589",
       "Count": 5,
       "Severity": "Medium",
@@ -1202,26 +1202,32 @@
       "Url": "http://thehackernews.com/2026/09/citrix-netscaler-cve-2026-88772-exploit.html"
     },
     {
-      "Cve": "CVE-2026-73570",
-      "Count": 4,
+      "Cve": "CVE-2026-86950",
+      "Count": 5,
       "Severity": "High",
-      "Url": "http://thehackernews.com/2026/09/attackers-exploit-zimbra-flaw-to-deploy.html"
+      "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-59310",
+      "Cve": "CVE-2026-88771",
       "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
+    },
+    {
+      "Cve": "CVE-2026-20079",
+      "Count": 4,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 523
+      "Count": 529
     },
     {
       "Keyword": "critical",
-      "Count": 252
+      "Count": 254
     },
     {
       "Keyword": "malware",
@@ -1229,7 +1235,7 @@
     },
     {
       "Keyword": "zero-day",
-      "Count": 141
+      "Count": 142
     },
     {
       "Keyword": "ransomware",
@@ -1245,7 +1251,7 @@
     },
     {
       "Keyword": "code execution",
-      "Count": 50
+      "Count": 51
     },
     {
       "Keyword": "leak",
@@ -1253,10 +1259,54 @@
     },
     {
       "Keyword": "cvss",
-      "Count": 34
+      "Count": 35
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "Source": "BleepingComputer",
+      "PublishedAt": "2026-12-29T20:36:45Z",
+      "Url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-29T12:03:05Z",
+      "Url": "http://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-29T07:50:25Z",
+      "Url": "http://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "Severity": "Critical",
+      "Cvss": 10.0,
+      "Cves": [
+        "CVE-2026-81735"
+      ]
+    },
+    {
+      "Title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-29T04:18:04Z",
+      "Url": "http://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
     {
       "Title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "Source": "BleepingComputer",
@@ -1431,50 +1481,6 @@
       "Cvss": 9.8,
       "Cves": [
         "CVE-2026-142383"
-      ]
-    },
-    {
-      "Title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-16T19:04:36Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-16T18:49:03Z",
-      "Url": "http://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "Severity": "Critical",
-      "Cvss": 10.0,
-      "Cves": [
-        "CVE-2026-131524"
-      ]
-    },
-    {
-      "Title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-16T10:24:02Z",
-      "Url": "http://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "Severity": "Critical",
-      "Cvss": 10.0,
-      "Cves": [
-        "CVE-2026-120017"
-      ]
-    },
-    {
-      "Title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-16T05:46:48Z",
-      "Url": "http://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-123903"
       ]
     }
   ]
