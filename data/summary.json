@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-12-30T10:30:00Z",
-  "TotalArticles": 3496,
+  "GeneratedAt": "2026-12-31T10:29:30Z",
+  "TotalArticles": 3510,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1459
+      "Count": 1465
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1145
+      "Count": 1152
     },
     {
       "Source": "Dark Reading",
@@ -16,7 +16,7 @@
     },
     {
       "Source": "CISA Advisories",
-      "Count": 348
+      "Count": 349
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 117
+      "Count": 119
     },
     {
       "Severity": "High",
-      "Count": 259
+      "Count": 260
     },
     {
       "Severity": "Medium",
-      "Count": 1534
+      "Count": 1540
     },
     {
       "Severity": "Low",
-      "Count": 1586
+      "Count": 1591
     }
   ],
   "DailyTrend": {
@@ -223,7 +223,8 @@
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
     "Datasets": [
       {
@@ -409,6 +410,7 @@
           0,
           10,
           15,
+          6,
           0
         ]
       },
@@ -595,7 +597,8 @@
           2,
           8,
           9,
-          2
+          8,
+          1
         ]
       },
       {
@@ -774,6 +777,7 @@
           0,
           8,
           2,
+          0,
           0,
           0,
           0,
@@ -967,6 +971,7 @@
           0,
           1,
           1,
+          1,
           0
         ]
       },
@@ -1153,6 +1158,7 @@
           0,
           0,
           1,
+          0,
           0
         ]
       }
@@ -1190,12 +1196,6 @@
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
     {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
       "Cve": "CVE-2026-88772",
       "Count": 5,
       "Severity": "Critical",
@@ -1208,30 +1208,36 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-88771",
-      "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisa-says-attackers-are-exploiting-two.html"
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
-      "Cve": "CVE-2026-20079",
+      "Cve": "CVE-2026-5430",
       "Count": 4,
-      "Severity": "Critical",
-      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
+      "Severity": "Medium",
+      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
+    },
+    {
+      "Cve": "CVE-2026-59310",
+      "Count": 4,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 529
+      "Count": 532
     },
     {
       "Keyword": "critical",
-      "Count": 254
+      "Count": 256
     },
     {
       "Keyword": "malware",
-      "Count": 173
+      "Count": 174
     },
     {
       "Keyword": "zero-day",
@@ -1247,7 +1253,7 @@
     },
     {
       "Keyword": "phishing",
-      "Count": 69
+      "Count": 70
     },
     {
       "Keyword": "code execution",
@@ -1263,6 +1269,39 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-30T15:18:58Z",
+      "Url": "http://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "Severity": "Critical",
+      "Cvss": 9.3,
+      "Cves": [
+        "CVE-2026-19490"
+      ]
+    },
+    {
+      "Title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-30T15:07:26Z",
+      "Url": "http://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "Severity": "Critical",
+      "Cvss": 9.6,
+      "Cves": [
+        "CVE-2026-162355"
+      ]
+    },
+    {
+      "Title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-30T05:18:45Z",
+      "Url": "http://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "Severity": "High",
+      "Cvss": 7.4,
+      "Cves": [
+        "CVE-2020-15175"
+      ]
+    },
     {
       "Title": "PaperCut patches seven flaws exploited in zero-day attacks",
       "Source": "BleepingComputer",
@@ -1448,39 +1487,6 @@
       "Cvss": 9.3,
       "Cves": [
         "CVE-2026-138442"
-      ]
-    },
-    {
-      "Title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-18T05:21:26Z",
-      "Url": "http://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-152654"
-      ]
-    },
-    {
-      "Title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-17T07:14:15Z",
-      "Url": "http://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
-      ]
-    },
-    {
-      "Title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-17T05:16:22Z",
-      "Url": "http://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "Severity": "Critical",
-      "Cvss": 9.8,
-      "Cves": [
-        "CVE-2026-142383"
       ]
     }
   ]
