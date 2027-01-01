@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2026-12-31T10:29:30Z",
-  "TotalArticles": 3510,
+  "GeneratedAt": "2027-01-01T10:52:48Z",
+  "TotalArticles": 3536,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1465
+      "Count": 1486
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1152
+      "Count": 1156
     },
     {
       "Source": "Dark Reading",
@@ -16,7 +16,7 @@
     },
     {
       "Source": "CISA Advisories",
-      "Count": 349
+      "Count": 350
     },
     {
       "Source": "Krebs on Security",
@@ -26,19 +26,19 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 119
+      "Count": 121
     },
     {
       "Severity": "High",
-      "Count": 260
+      "Count": 261
     },
     {
       "Severity": "Medium",
-      "Count": 1540
+      "Count": 1548
     },
     {
       "Severity": "Low",
-      "Count": 1591
+      "Count": 1606
     }
   ],
   "DailyTrend": {
@@ -381,7 +381,7 @@
           1,
           0,
           9,
-          0,
+          13,
           6,
           13,
           7,
@@ -411,7 +411,7 @@
           10,
           15,
           6,
-          0
+          8
         ]
       },
       {
@@ -598,7 +598,7 @@
           8,
           9,
           8,
-          1
+          5
         ]
       },
       {
@@ -972,7 +972,7 @@
           1,
           1,
           1,
-          0
+          1
         ]
       },
       {
@@ -1214,34 +1214,34 @@
       "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
+      "Cve": "CVE-2026-82329",
+      "Count": 4,
+      "Severity": "Medium",
+      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
+    },
+    {
       "Cve": "CVE-2026-5430",
       "Count": 4,
       "Severity": "Medium",
       "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
-    },
-    {
-      "Cve": "CVE-2026-59310",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/08/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 532
+      "Count": 535
     },
     {
       "Keyword": "critical",
-      "Count": 256
+      "Count": 257
     },
     {
       "Keyword": "malware",
-      "Count": 174
+      "Count": 176
     },
     {
       "Keyword": "zero-day",
-      "Count": 142
+      "Count": 143
     },
     {
       "Keyword": "ransomware",
@@ -1249,7 +1249,7 @@
     },
     {
       "Keyword": "vulnerability",
-      "Count": 82
+      "Count": 83
     },
     {
       "Keyword": "phishing",
@@ -1257,7 +1257,7 @@
     },
     {
       "Keyword": "code execution",
-      "Count": 51
+      "Count": 52
     },
     {
       "Keyword": "leak",
@@ -1269,6 +1269,28 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-31T15:17:26Z",
+      "Url": "http://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "Severity": "High",
+      "Cvss": null,
+      "Cves": [
+        null
+      ]
+    },
+    {
+      "Title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "Source": "The Hacker News",
+      "PublishedAt": "2026-12-31T08:48:35Z",
+      "Url": "http://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "Severity": "Critical",
+      "Cvss": 9.2,
+      "Cves": [
+        "CVE-2026-107101"
+      ]
+    },
     {
       "Title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
       "Source": "The Hacker News",
@@ -1465,28 +1487,6 @@
       "Cvss": null,
       "Cves": [
         null
-      ]
-    },
-    {
-      "Title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-18T08:56:08Z",
-      "Url": "http://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "Severity": "Critical",
-      "Cvss": 9.5,
-      "Cves": [
-        "CVE-2026-133146"
-      ]
-    },
-    {
-      "Title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "Source": "The Hacker News",
-      "PublishedAt": "2026-12-18T05:21:43Z",
-      "Url": "http://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "Severity": "Critical",
-      "Cvss": 9.3,
-      "Cves": [
-        "CVE-2026-138442"
       ]
     }
   ]
