@@ -1,14 +1,14 @@
 {
-  "GeneratedAt": "2027-01-01T10:52:48Z",
-  "TotalArticles": 3536,
+  "GeneratedAt": "2027-01-02T10:07:08Z",
+  "TotalArticles": 3544,
   "SourceBreakdown": [
     {
       "Source": "The Hacker News",
-      "Count": 1486
+      "Count": 1493
     },
     {
       "Source": "BleepingComputer",
-      "Count": 1156
+      "Count": 1157
     },
     {
       "Source": "Dark Reading",
@@ -26,7 +26,7 @@
   "SeverityBreakdown": [
     {
       "Severity": "Critical",
-      "Count": 121
+      "Count": 122
     },
     {
       "Severity": "High",
@@ -34,11 +34,11 @@
     },
     {
       "Severity": "Medium",
-      "Count": 1548
+      "Count": 1554
     },
     {
       "Severity": "Low",
-      "Count": 1606
+      "Count": 1607
     }
   ],
   "DailyTrend": {
@@ -224,7 +224,8 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ],
     "Datasets": [
       {
@@ -411,7 +412,8 @@
           10,
           15,
           6,
-          8
+          8,
+          7
         ]
       },
       {
@@ -598,7 +600,8 @@
           8,
           9,
           8,
-          5
+          5,
+          1
         ]
       },
       {
@@ -777,6 +780,7 @@
           0,
           8,
           2,
+          0,
           0,
           0,
           0,
@@ -972,7 +976,8 @@
           1,
           1,
           1,
-          1
+          1,
+          0
         ]
       },
       {
@@ -1159,6 +1164,7 @@
           0,
           1,
           0,
+          0,
           0
         ]
       }
@@ -1166,20 +1172,26 @@
   },
   "TopCves": [
     {
-      "Cve": "CVE-2026-111497",
-      "Count": 11,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-    },
-    {
       "Cve": "CVE-2026-142748",
       "Count": 11,
       "Severity": "Critical",
       "Url": "http://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
     },
     {
+      "Cve": "CVE-2026-111497",
+      "Count": 11,
+      "Severity": "Medium",
+      "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
+    },
+    {
       "Cve": "CVE-2026-109618",
       "Count": 9,
+      "Severity": "Medium",
+      "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
+    },
+    {
+      "Cve": "CVE-2026-109619",
+      "Count": 8,
       "Severity": "Medium",
       "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
     },
@@ -1190,10 +1202,10 @@
       "Url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
     },
     {
-      "Cve": "CVE-2026-109619",
-      "Count": 8,
+      "Cve": "CVE-2026-21589",
+      "Count": 5,
       "Severity": "Medium",
-      "Url": "http://thehackernews.com/2026/11/everything-is-web-application-including.html"
+      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
       "Cve": "CVE-2026-88772",
@@ -1208,28 +1220,22 @@
       "Url": "http://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html"
     },
     {
-      "Cve": "CVE-2026-21589",
-      "Count": 5,
-      "Severity": "Medium",
-      "Url": "https://www.cisa.gov/news-events/alerts/2026/10/15/cisa-adds-one-known-exploited-vulnerability-catalog"
+      "Cve": "CVE-2026-20079",
+      "Count": 4,
+      "Severity": "Critical",
+      "Url": "http://thehackernews.com/2026/09/cisco-fmc-flaws-exploited-to-steal.html"
     },
     {
-      "Cve": "CVE-2026-82329",
+      "Cve": "CVE-2026-18577",
       "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-jfrog-artifactory-flaw-to-forge-admin-tokens/"
-    },
-    {
-      "Cve": "CVE-2026-5430",
-      "Count": 4,
-      "Severity": "Medium",
-      "Url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-sharepoint-wso2-adobe-commerce-flaws-exploited-in-attacks/"
+      "Severity": "High",
+      "Url": "http://thehackernews.com/2026/08/cisa-adds-exploited-n-able-n-central.html"
     }
   ],
   "TopKeywords": [
     {
       "Keyword": "exploit",
-      "Count": 535
+      "Count": 538
     },
     {
       "Keyword": "critical",
@@ -1245,11 +1251,11 @@
     },
     {
       "Keyword": "ransomware",
-      "Count": 107
+      "Count": 108
     },
     {
       "Keyword": "vulnerability",
-      "Count": 83
+      "Count": 84
     },
     {
       "Keyword": "phishing",
@@ -1269,6 +1275,17 @@
     }
   ],
   "RecentCritical": [
+    {
+      "Title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "Source": "The Hacker News",
+      "PublishedAt": "2027-01-01T05:47:13Z",
+      "Url": "http://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "Severity": "Critical",
+      "Cvss": 9.3,
+      "Cves": [
+        "CVE-2026-160777"
+      ]
+    },
     {
       "Title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "Source": "The Hacker News",
@@ -1476,17 +1493,6 @@
       "Cvss": 9.0,
       "Cves": [
         "CVE-2026-146888"
-      ]
-    },
-    {
-      "Title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "Source": "BleepingComputer",
-      "PublishedAt": "2026-12-18T11:24:48Z",
-      "Url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "Severity": "High",
-      "Cvss": null,
-      "Cves": [
-        null
       ]
     }
   ]
